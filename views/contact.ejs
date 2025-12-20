@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+   <%-  include('headerfiles.ejs')  %>
+   <link rel="stylesheet" href="/css/style.css">
+   <link rel="stylesheet" href="/css/script.js">
+  </head>
+
+  <body class="bg-dark" style="font-family:sans-serif;">
+
+  <!-- NavBar -->
+<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
+ <div class="container-fluid">
+    <a class="navbar-brand " href="/">
+     <img src="/css/images/sklog10.jpeg" alt="" width="200px" height="350px">
+
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+
+        <li class="nav-item ">
+          <a class="nav-link active " aria-current="page" style="color:white;" href="/">Home</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" style="color:white;" href="/contact">Contact</a>
+         </li>
+
+         <li>
+          <a class="nav-link active" aria-current="page" style="color:white;" href="/about">About</a>
+        </li>
+
+      
+
+
+      </ul>
+      
+      
+    </div>
+  </div>
+</nav> 
+<!-- NavBAR CLOSE -->
+
+
+<!-- heading -->
+<div class="p-4">
+<h1 class="display-1 text-center text-white">Contact</h1>
+</div>
+
+
+<form id="contactForm">
+  <label class="">Email:</label><br>
+  <input class="form-control"type="text" id="Email"><br><br>
+
+  <label>Message:</label><br>
+  <input class="form-control" type="text" id="Message"><br><br>
+  
+  <div class="d-grid gap-2">
+  <button class= "btn btn-primary" type="button" onclick="handleFormSubmit()">Submit</button>
+  </div>
+</form>
+<p id="serverResponse"></p>
+
+
+
+
+
+
+<div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.9032117420807!2d74.87157317470157!3d31.636500341397095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39196357d4fdd50f%3A0xbc63a447f674b0e9!2sVMM%20Education!5e0!3m2!1sen!2sin!4v1751185428573!5m2!1sen!2sin" width="100%" height="500" style="border: 4px;;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+
+
+
+
+
+<script>
+  function handleFormSubmit() {
+    const Email = document.getElementById('Email').value;
+    const Message = document.getElementById('Message').value;
+
+    fetch('/contactForm', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ Email, Message })
+    })
+    .then(res => res.text())
+    .then(res => {
+      document.getElementById('serverResponse').innerText = res;
+      document.getElementById('contactForm').reset();
+    })
+    .catch(err => console.error('Error:', err));
+  }
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- footer 1-->
+ 
+    
+   <footer class="position-relative">
+  <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
+  <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4 ">
+    <img src="/css/images/flogo.svg" class="p-2alt="height="50px">
+    <h4>Stay Connected</h4>
+    <ul class="p-2 "style="list-style: none;">
+      <h2>Information</h2>
+      <li>Follow us on Social Media</li>
+      <li>Imported / Marketed By</li>
+          <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
+          <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli </li>
+          <li>Nehru Place, New Delhi - 110019 </li>
+          <li>PAN: AAECB6490N </li>
+          <li>Email:customercare@brandeyes.in </li>
+          <li>Phone:01142700400li </li>
+          <li>Monday to Friday </li>
+          <li>10.00AM to 04.00PM</li>
+          <div class=""style="display: flex;">
+            <li class="p-3"><img src="/css/images/instalogo.png" alt=""height="35px"></li>
+            <li class="p-3"><img src="/css/images/youtubelogo.png" alt=""height="35px"></li>
+            <li class="p-3"><img src="/css/images/facebooklogo.png" alt=""height="35px"></li>
+            <li class="p-3"><img src="/css/images/xlogo.png" alt=""height="35px"></li>
+            <li class="p-3"><img src="/css/images/chatlogo.png" alt=""height="35px"></li>
+          </div>
+         
+    </ul>
+  </div>
+
+</footer>
+<!-- footer 1 close -->
+
+<!-- footer2 -->
+<div class="foot">
+
+ <p class="text-center text-white pt-2">
+  <span>&copy; 2025</span>
+  <span>Developed by: Dhruv Mehta</span>
+</p>
+
+
+</div>
+<!-- footer2 close -->
+
+
+

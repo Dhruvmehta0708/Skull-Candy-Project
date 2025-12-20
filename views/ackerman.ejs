@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ackerman's Edition</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body, html { height: 100%; margin: 0; }
+    .bg-video { position: fixed; top: 0; left: 0; min-width: 100%; min-height: 100%; object-fit: cover; z-index: -1; }
+    .navbar { padding-top: 20px; padding-bottom: 12px; }
+    .navbar-brand img { height: 100px; border-radius: 20px; }
+    .navbar-nav .nav-link { font-size: 1.3rem; padding: 12px 20px; }
+    .navbar-nav .nav-link:hover { background-color: #0e0c0c; padding: 20px; border-radius: 25px; }
+    img:hover { transform: scale(1.1); transition: 0.5s ease; }
+    footer { margin: 0; padding: 0; }
+    .foot { background-color:black; padding: 20px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
+  <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="/css/images/sklog10.jpeg" alt="Skullcandy" width="200px" height="350px">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li class="nav-item"><a class="nav-link active text-white" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="/contact">Contact</a></li>
+          <li><a class="nav-link active text-white" href="/about">About</a></li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+  <!-- Video -->
+  <video autoplay muted loop class="bg-video">
+    <source src="/css/videos/bg video 3.mov" type="video/mp4">
+  </video>
+
+  <!-- Heading -->
+  <div class="container-fluid mt-4">
+    <h3 class="text-center text-white py-3 display-5 mb-2" style="background: linear-gradient(grey, black);">
+      THE ACKERMAN'S EDITION
+    </h3>
+  </div>
+
+  <!-- Product Cards -->
+  <div class="container py-4">
+    <div class="row row-cols-1 row-cols-md-3 g-4 mt-0">
+      <div class="col">
+        <div class="card h-100 text-white bg-dark">
+          <img src="/css/images/ear1.webp" class="card-img-top" alt="Ackerman Alpha">
+          <div class="card-body">
+            <h5 class="card-title">Ackerman Alpha</h5>
+            <p class="card-text">Bold bass and precision-engineered for deep sound.</p>
+            <div class="price-tag fw-bold mb-2">₹3,499</div>
+            <div class="d-grid">
+              <button class="btn btn-primary" onclick="handleBuy(0)">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-white bg-dark">
+          <img src="/css/images/ear3.png" class="card-img-top" alt="Ackerman Titan">
+          <div class="card-body">
+            <h5 class="card-title">Ackerman Titan</h5>
+            <p class="card-text">Immersive sound and superior comfort for all-day use.</p>
+            <div class="price-tag fw-bold mb-2">₹5,299</div>
+            <div class="d-grid">
+              <button class="btn btn-primary" onclick="handleBuy(1)">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-white bg-dark">
+          <img src="/css/images/ear4.png" class="card-img-top" alt="Ackerman Core">
+          <div class="card-body">
+            <h5 class="card-title">Ackerman Core</h5>
+            <p class="card-text">Wireless, durable, and designed for true freedom.</p>
+            <div class="price-tag fw-bold mb-2">₹2,999</div>
+            <div class="d-grid">
+              <button class="btn btn-primary" onclick="handleBuy(2)">BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Purchase Modal -->
+  <div class="modal fade" id="pricingModal" tabindex="-1" aria-labelledby="pricingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-white text-black">
+        <div class="modal-header">
+          <h5 class="modal-title" id="pricingModalLabel">Confirm Your Purchase</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="text-center mb-3">
+            <h4 id="modalProductTitle"></h4>
+            <p id="modalProductDesc" class="small text-secondary"></p>
+            <h5>Price: ₹<span id="modalProductPrice"></span></h5>
+          </div>
+          <form id="purchaseForm">
+            <div class="mb-3">
+              <label for="userEmail" class="form-label">Enter your Email to Confirm Purchase</label>
+              <input type="email" class="form-control" id="userEmail" required placeholder="your.email@example.com">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Confirm Purchase</button>
+          </form>
+          <div id="purchaseResponse" class="mt-3 text-center"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="position-relative mt-2">
+    <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4">
+      <h4>Stay Connected</h4>
+      <p>Developed by Dhruv Mehta © 2025</p>
+    </div>
+  </footer>
+
+  <div class="foot text-center text-white">
+    <p class="pt-2 mb-0">&copy; 2025 Developed by: Dhruv Mehta</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+   
+    const products = [
+      { title: "Ackerman Alpha", price: 3499, desc: "Bold bass and precision-engineered for deep sound." },
+      { title: "Ackerman Titan", price: 5299, desc: "Immersive sound and superior comfort for all-day use." },
+      { title: "Ackerman Core", price: 2999, desc: "Wireless, durable, and designed for true freedom." }
+    ];
+
+    // Show modal
+    function handleBuy(index) {
+      const product = products[index];
+      document.getElementById("modalProductTitle").innerText = product.title;
+      document.getElementById("modalProductDesc").innerText = product.desc;
+      document.getElementById("modalProductPrice").innerText = product.price;
+      document.getElementById("purchaseForm").dataset.selectedProduct = index;
+      const modal = new bootstrap.Modal(document.getElementById("pricingModal"));
+      modal.show();
+    }
+
+    // Handle purchase form
+    document.getElementById("purchaseForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const email = document.getElementById("userEmail").value.trim();
+      const index = this.dataset.selectedProduct;
+      const product = products[index];
+      const data = { email, product_name: product.title, price: product.price };
+
+      try {
+        const res = await fetch("http://localhost:3000/purchase", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+
+        const text = await res.text();
+        document.getElementById("purchaseResponse").innerText = text;
+        this.reset();
+      } catch (err) {
+        console.error(err);
+        document.getElementById("purchaseResponse").innerText = " Error submitting purchase.";
+      }
+    });
+  </script>
+</body>
+</html>
