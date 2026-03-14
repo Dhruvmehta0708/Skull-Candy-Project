@@ -2,204 +2,169 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>luther edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesh ANC — Skullcandy</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="bootstrap/js/bootstrap.js">
-  <link rel="stylesheet" href="">
-    <style>
-    ul{
-      list-style-type: none;
-    }
-    .foot{
-      background-color: black;
-      padding: 15px;
-    }
-    .navbar {
-    padding-top: 20px;
-    padding-bottom: 12px;
-  }
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="story-body">
 
-  .navbar-brand img {
-    height: 100px;
-    background: transparent;
-    border-radius: 20px; 
-   background: none;
-  }
-
-  .navbar-nav .nav-link {
-    font-size: 1.3rem; 
-    padding: 12px 20px;
-  }
-   .navbar-nav .nav-link:hover{
-    background-color: #0e0c0c;
-    padding: 20px;
-    border-radius: 25px;
-   }
-
-
-  .navbar-text {
-    font-size: 8.8rem;
-  }
-
-  .form-control {
-    height: 45px; 
-  }
-    </style>
-    </head>
-<body class="bg-dark style" style="font-family: orbitron , sans-serif";>
- <!-- NavBar -->
-<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
- <div class="container-fluid">
-    <a class="navbar-brand " href="/">
-     <img src="/css/images/sklog10.jpeg" alt="" width="200px" height="350px">
-
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
-
-        <li class="nav-item ">
-          <a class="nav-link active " aria-current="page" style="color:white;" href="/">Home</a>
-        </li>
-        
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/contact">Contact</a>
-         </li>
-
-         <li>
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/about">About</a>
-        </li>
-
-      
-
-
-      </ul>
-      
-      
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg story-navbar" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="/css/images/sklog10.jpeg" alt="Skullcandy Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav4">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav4">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-white" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="/contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="/about">About</a></li>
+        </ul>
+      </div>
     </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="story-hero">
+    <div class="story-tag">Skullcandy Premium</div>
+    <h1 class="story-title">Hesh ANC</h1>
+    <p class="story-subtitle">Pure silence. Pure sound. Pure focus.</p>
+    <div class="story-price-pill">Starting at ₹6,999</div>
+    <div class="story-btn-row">
+      <button class="story-btn-white" onclick="scrollToBuy()">Buy Now</button>
+      <button class="story-btn-ghost" onclick="scrollToFeatures()">Learn More</button>
+    </div>
+  </section>
+
+  <!-- Story 1 -->
+  <section class="story-section">
+    <div class="story-label">The story</div>
+    <h2 class="story-heading">The world goes quiet. The music stays loud.</h2>
+    <p class="story-text">Hesh ANC is Skullcandy's most advanced headphone. Built for professionals, creators, and audiophiles who demand the absolute best. Active Noise Cancellation removes up to 35dB of ambient noise, leaving nothing between you and your music. Whether it's a busy office, a loud plane, or a crowded cafe — Hesh ANC creates your own personal sanctuary.</p>
+  </section>
+
+  <!-- Product Image -->
+  <div class="story-img-wrap">
+    <img src="/css/images/sc10.jpeg" alt="Hesh ANC" class="story-product-img">
   </div>
-</nav> 
-<!-- NavBAR CLOSE -->
- 
-<div class="p-5 m-5 border border-1 row row-cols-md-2 rounded-4">
-    <div>
-        <img src="css/images/skuls2.jpg" alt="" class="rounded-4 w-100">
+
+  <!-- Features -->
+  <section class="story-features" id="features">
+    <div class="story-feature-card">
+      <div class="story-feature-icon">🔇</div>
+      <h4>Active noise cancelling</h4>
+      <p>Industry-leading ANC blocks up to 35dB — flights, offices, streets — silenced.</p>
     </div>
-    <div>
-        <h1 class="text-info text-center">Skullcandy <i>Push Active</i></h1>
-        <p class="text-white p-3 text-capitalize">
-           fuga doloribus placeat illum perspiciatis commodi quasi accusamus dolores labore ullam odio magnam optio cupiditate, eius, aliquid distinctio reprehenderit cum? Atque, quidem reprehenderit consectetur ducimus repudiandae sed omnis architecto nam?Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem ipsa autem eos saepe a animi maiores accusantium, expedita quia. Saepe asperiores quidem voluptates minus molestiae. Ipsa tempora praesentium eveniet voluptatum, quidem animi! Tenetur molestiae odit ex doloribus cum reprehenderit natus voluptatem modi deleniti dolorum asperiores impedit iste, aliquid delectus magnam repellendus eius quae voluptas libero non. Asperiores repudiandae aliquid ab provident iste quam similique atque sit aut impedit, magni culpa et consectetur minus quae adipisci earum ullam molestias, rem quod id labore facere? Modi, vitae magni! A magni esse neque non iste aliquam repudiandae animi temporibus? Minima ipsa earum Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus neque animi placeat tempore deserunt optio natus eaque quos, unde qui tenetur consequuntur consectetur. Fuga, suscipit.
-       
-          
-<div class="d-grid gap-2">
-  <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal" >BUY NOW</button>         
-  
-
-
-
-</div>
-
-
-
-  
-   
-       
-
+    <div class="story-feature-card">
+      <div class="story-feature-icon">🎚️</div>
+      <h4>Personal sound</h4>
+      <p>Adjust EQ and ANC levels via the Skullcandy app for a truly personalised experience.</p>
     </div>
-</div>
-
-
+    <div class="story-feature-card">
+      <div class="story-feature-icon">🔋</div>
+      <h4>Massive battery</h4>
+      <p>Up to 22 hours with ANC on. Up to 40 hours with ANC off. Always ready.</p>
     </div>
-</div>
+  </section>
 
+  <!-- Specs -->
+  <div class="story-specs">
+    <div class="story-spec"><div class="story-spec-val">35dB</div><div class="story-spec-label">Noise reduction</div></div>
+    <div class="story-spec"><div class="story-spec-val">22h</div><div class="story-spec-label">ANC battery</div></div>
+    <div class="story-spec"><div class="story-spec-val">40h</div><div class="story-spec-label">Max battery</div></div>
+    <div class="story-spec"><div class="story-spec-val">40mm</div><div class="story-spec-label">Driver size</div></div>
+  </div>
 
+  <!-- Story 2 -->
+  <section class="story-section">
+    <div class="story-label">For professionals</div>
+    <h2 class="story-heading">Meetings, music, and everything in between.</h2>
+    <p class="story-text">The built-in microphone system uses 4 mics to isolate your voice and eliminate background noise on calls. Crystal-clear communication whether you're in a boardroom or working from a coffee shop. Hesh ANC isn't just a headphone — it's a productivity tool.</p>
+  </section>
 
+  <!-- Buy CTA -->
+  <section class="story-buy" id="buy">
+    <h2 class="story-buy-title">Experience true silence.</h2>
+    <p class="story-buy-sub">Free shipping on orders above ₹999</p>
+    <button class="story-btn-white" data-bs-toggle="modal" data-bs-target="#buyModal">Buy Now — ₹6,999</button>
+  </section>
 
-<div>
-<h1 class=" text-center p-5 m-3 bg-black text-info border-0 rounded-4">🎧 Skullcandy Hesh Evo – Key Features</h1>
-</div>
-
-
-<div class="text-info p-4 m-3  row row-cols-2" >
-    <div class="p-4">
-    <ul class=" fs-4" class="text-decoration-none;">
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Environmental Friendly Made with 50% certified recycled plastics and uses minimal packaging.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"><li> Powerful Sound Quality
-Delivers rich bass and clear highs with custom-tuned drivers.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Noise-Isolating Fit
-Designed for a snug in-ear fit that blocks external noise.</li></div>
-       <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"> <li> Intuitive Controls
-Built-in microphone with control buttons for music, volume, and calls.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Long Battery Life
-Up to 20 hours of battery (8 hours in earbuds + 12 hours from charging case).
-</li></div>
-      <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"><li> Rapid Charging
-10 minutes of charge = 2 hours of playtime.</li></div>
-      </ul>
-    </div>
-     <div class="p-4">
-      <ul class=" fs-4" class="text-decoration-none;">
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Environmental Friendly Made with 50% certified recycled plastics and uses minimal packaging.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"><li> Powerful Sound Quality
-Delivers rich bass and clear highs with custom-tuned drivers.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Noise-Isolating Fit
-Designed for a snug in-ear fit that blocks external noise.</li></div>
-       <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"> <li> Intuitive Controls
-Built-in microphone with control buttons for music, volume, and calls.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-info bg-black"><li> Long Battery Life
-Up to 20 hours of battery (8 hours in earbuds + 12 hours from charging case).
-</li></div>
-      <div class="border border-1 rounded-4 p-3 m-4 text-info bg-black"><li> Rapid Charging
-10 minutes of charge = 2 hours of playtime.</li></div>
-      </ul>
+  <!-- Modal -->
+  <div class="modal fade" id="buyModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Confirm Purchase — Hesh ANC</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary mb-1">Price: ₹6,999</p>
+          <input type="email" id="buyerEmail" class="form-control mt-3" placeholder="Enter your email" required>
+          <div id="purchaseResponse" class="mt-3 text-center text-success"></div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="story-btn-white w-100" id="confirmPurchase">Confirm Purchase</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <footer class="position-relative">
-  <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
-  <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4 ">
-    <img src="/css/images/flogo.svg" class="p-2alt="height="50px">
-    <h4>Stay Connected</h4>
-    <ul class="p-2 "style="list-style: none;">
-      <h2>Information</h2>
-      <li>Follow us on Social Media</li>
-      <li>Imported / Marketed By</li>
-          <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
-          <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli </li>
-          <li>Nehru Place, New Delhi - 110019 </li>
-          <li>PAN: AAECB6490N </li>
-          <li>Email:customercare@brandeyes.in </li>
-          <li>Phone:01142700400li </li>
-          <li>Monday to Friday </li>
-          <li>10.00AM to 04.00PM</li>
-          <div class=""style="display: flex;">
-            <li class="p-3"><img src="/css/images/instalogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css//images/youtubelogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css//images/facebooklogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css//images/xlogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/chatlogo.png" alt=""height="35px"></li>
-          </div>
-         
-    </ul>
+   <!-- Footer -->
+  <footer class="position-relative mt-2">
+    <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100 footer-img" alt="Footer">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4">
+      <img src="/css/images/flogo.svg" class="p-2" alt="Footer Logo" height="50px">
+      <h4>Stay Connected</h4>
+      <ul class="p-2" style="list-style: none;">
+        <h2>Information</h2>
+        <li>Follow us on Social Media</li>
+        <li>Imported / Marketed By</li>
+        <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
+        <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli</li>
+        <li>Nehru Place, New Delhi - 110019</li>
+        <li>PAN: AAECB6490N</li>
+        <li>Email: customercare@brandeyes.in</li>
+        <li>Phone: 01142700400</li>
+        <li>Monday to Friday — 10:00AM to 04:00PM</li>
+        <div class="d-flex">
+          <li class="p-3"><img src="/css/images/instalogo.png" alt="Instagram" height="35px"></li>
+          <li class="p-3"><img src="/css/images/youtubelogo.png" alt="YouTube" height="35px"></li>
+          <li class="p-3"><img src="/css/images/facebooklogo.png" alt="Facebook" height="35px"></li>
+          <li class="p-3"><img src="/css/images/xlogo.png" alt="X" height="35px"></li>
+          <li class="p-3"><img src="/css/images/chatlogo.png" alt="Chat" height="35px"></li>
+        </div>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="foot">
+    <p class="text-center text-white pt-2">
+      <span>&copy; 2025</span>
+      <span>Developed by: Dhruv Mehta</span>
+    </p>
   </div>
+  <!-- Footer Close -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function scrollToBuy() { document.getElementById('buy').scrollIntoView({ behavior: 'smooth' }); }
+    function scrollToFeatures() { document.getElementById('features').scrollIntoView({ behavior: 'smooth' }); }
 
-</footer>
-<!-- footer 1 close -->
-
-<!-- footer2 -->
-<div class="foot">
-
- <p class="text-center text-white pt-2">
-  <span>&copy; 2025</span>
-  <span>Developed by: Dhruv Mehta</span>
-</p>
-
-
-</div>
-</div>
-
+    document.getElementById('confirmPurchase').addEventListener('click', async () => {
+      const email = document.getElementById('buyerEmail').value;
+      if (!email) return alert('Please enter your email!');
+      const res = await fetch('/purchase', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, product_name: "Hesh ANC", price: 6999 })
+      });
+      const msg = await res.text();
+      document.getElementById('purchaseResponse').innerText = msg;
+      document.getElementById('buyerEmail').value = '';
+    });
+  </script>
 </body>
 </html>

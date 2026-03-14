@@ -2,246 +2,170 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>luther edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smokin' Buds — Skullcandy</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="bootstrap/js/bootstrap.js">
-  <link rel="stylesheet" href="">
-<style>
-  ul{
-    list-style-type: none;
-  }
-  .navbar {
-    padding-top: 20px;
-    padding-bottom: 12px;
-  }
-
-  .navbar-brand img {
-    height: 100px;
-    background: transparent;
-    border-radius: 20px; 
-   background: none;
-  }
-
-  .navbar-nav .nav-link {
-    font-size: 1.3rem; 
-    padding: 12px 20px;
-  }
-   .navbar-nav .nav-link:hover{
-    background-color: #0e0c0c;
-    padding: 20px;
-    border-radius: 25px;
-   }
-
-
-  .navbar-text {
-    font-size: 8.8rem;
-  }
-
-  .form-control {
-    height: 45px; 
-  }
-  .foot{
-    background-color: black;
-    padding: 15px;
-  }
-  .offcanvas-body button:hover{
-    background-color:rgb(184, 182, 182);
-  }
-</style>
+  <link rel="stylesheet" href="/css/style.css">
 </head>
-<body class="bg-dark style" style="font-family: orbitron , sans-serif";></body>
- <!-- NavBar -->
-<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
- <div class="container-fluid">
-    <a class="navbar-brand " href="/">
-     <img src="/css/images/sklog10.jpeg" alt="" width="200px" height="350px">
+<body class="story-body">
 
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
-
-        <li class="nav-item ">
-          <a class="nav-link active " aria-current="page" style="color:white;" href="/">Home</a>
-        </li>
-        
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/contact">Contact</a>
-         </li>
-
-         <li>
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/about">About</a>
-        </li>
-
-         
-
-
-      </ul>
-      
-      
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg story-navbar" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="/css/images/sklog10.jpeg" alt="Skullcandy Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav1">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav1">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-white" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="/contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active text-white" href="/about">About</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</nav> 
-<!-- NavBAR CLOSE -->
+  </nav>
 
-
-
-<div class="p-5 m-5 border border-1 row row-cols-2 rounded-4">
-    <div>
-        <img src="/css//images/C2.jpeg" alt="" class="rounded-4 w-100">
+  <!-- Hero -->
+  <section class="story-hero">
+    <div class="story-tag">Skullcandy Earbuds</div>
+    <h1 class="story-title">Smokin' Buds</h1>
+    <p class="story-subtitle">Silence the world. Feel every note.</p>
+    <div class="story-price-pill">Starting at ₹2,999</div>
+    <div class="story-btn-row">
+      <button class="story-btn-white" onclick="scrollToBuy()">Buy Now</button>
+      <button class="story-btn-ghost" onclick="scrollToFeatures()">Learn More</button>
     </div>
-    <div>
-        <h1 class="text-danger text-center">Skullcandy Smokin' Buds.</h1>
-        <p class="text-white p-3 text-capitalize">
-           Lorem ipsum dolor sit amet, consectetur adipisi accusantium inventore tempore hic enim, adipisci nesciunt, odit placeat natus recusandae voluptate quos? Ipsam aspernatur impedit dignissimos quis laboriosam impedit? Accusamus!  Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus quisquam odit ducimus corporis consectetur. Aut cumque nihil debitis nam ut aliquam odit tempore! Quia error iusto quas maxime. Ipsum, expedita. Laudantium repellendus aperiam quasi facere. Autem voluptatum porro ab ducimus reiciendis nisi nam, velit ad rerum reprehenderit consectetur cupiditate rem repellat delectus eveniet ratione repudiandae unde explicabo. Impedit perspiciatis ipsam earum. Repellat molestiae debitis dolore alias similique obcaecati dolores ullam ad commodi mollitia? Saepe, sint? Ratione quas at cum nostrum beatae aspernatur recusandae fuga repellat suscipit iusto minus nobis, numquam qui consequuntur eos vitae sit voluptate rem unde maxime. Iusto! Lorem ipsum dolor sit amet consectetur adipisicing elit. At aliquid dolorem reprehenderit ipsa voluptatem dignissimos magnam porro nemo dolor in?
-        </p>
-        
-       
-     
+  </section>
 
-      
-  
+  <!-- Story 1 -->
+  <section class="story-section">
+    <div class="story-label">The story</div>
+    <h2 class="story-heading">Built for those who refuse to compromise.</h2>
+    <p class="story-text">Smokin' Buds weren't designed in a boardroom. They were designed for the streets, the gym, and the late-night sessions — anywhere life gets loud and you need your music louder. Every driver, every curve is precision-crafted for one purpose: pure, unapologetic sound.</p>
+  </section>
 
-<div class="d-grid gap-2">
-  <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal" >BUY NOW</button>         
-  
-
-
-
-</div>
-
-
-</div>
-
-
-  
- 
-</div>    
-</div>
-</div>
-</div>
-
- 
-
-
-
-
-
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
- 
-</div>    
-</div>
-
-
-<div>
-<h1 class=" text-center p-5 m-3 bg-black text-danger border-0 rounded-4">🎧 Skullcandy Smokin' Buds – Key Features</h1>
-</div>
-
-
-<div class="text-white p-4 m-3  row row-cols-sm-2 row-cols-1 row-cols-lg-2" >
-    <div class="p-4">
-    <ul class=" fs-4" class="text-decoration-none;">
-        <div class="border border-1  rounded-4 p-3 m-4  text-danger  bg-black shadow "><li> Environmental Friendly Made with 50% certified recycled plastics and uses minimal packaging.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Powerful Sound Quality
-Delivers rich bass and clear highs with custom-tuned drivers.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-danger bg-black"><li> Noise-Isolating Fit
-Designed for a snug in-ear fit that blocks external noise.</li></div>
-       <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"> <li> Intuitive Controls
-Built-in microphone with control buttons for music, volume, and calls.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4  text-danger bg-black"><li> Long Battery Life
-Up to 20 hours of battery (8 hours in earbuds + 12 hours from charging case).
-</li></div>
-      <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Rapid Charging
-10 minutes of charge = 2 hours of playtime.</li></div>
-      </ul>
-    </div>
-    <div class="p-4">
-     <ul class=" fs-4 ">
-        <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Environmental Friendly Made with 50% certified recycled plastics and uses minimal packaging.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Powerful Sound Quality
-Delivers rich bass and clear highs with custom-tuned drivers.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Noise-Isolating Fit
-Designed for a snug in-ear fit that blocks external noise.</li></div>
-       <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"> <li> Intuitive Controls
-Built-in microphone with control buttons for music, volume, and calls.</li></div>
-        <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Long Battery Life
-Up to 20 hours of battery (8 hours in earbuds + 12 hours from charging case).
-</li></div>
-      <div class="border border-1 rounded-4 p-3 m-4 text-danger bg-black"><li> Rapid Charging
-10 minutes of charge = 2 hours of playtime.</li></div>
-    </ul>
-    </div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-     <footer class="position-relative mt-2">
-  <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
-  <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4 ">
-    <img src="/css//images/flogo.svg" class="p-2alt="height="50px">
-    <h4>Stay Connected</h4>
-    <ul class="p-2 "style="list-style: none;">
-      <h2>Information</h2>
-      <li>Follow us on Social Media</li>
-      <li>Imported / Marketed By</li>
-          <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
-          <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli </li>
-          <li>Nehru Place, New Delhi - 110019 </li>
-          <li>PAN: AAECB6490N </li>
-          <li>Email:customercare@brandeyes.in </li>
-          <li>Phone:01142700400li </li>
-          <li>Monday to Friday </li>
-          <li>10.00AM to 04.00PM</li>
-          <div class=""style="display: flex;">
-            <li class="p-3"><img src="/images/instalogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/images/youtubelogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/images/facebooklogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/images/xlogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/images/chatlogo.png" alt=""height="35px"></li>
-          </div>
-         
-    </ul>
+  <!-- Product Image -->
+  <div class="story-img-wrap">
+    <img src="/css/images/C2.jpeg" alt="Smokin Buds" class="story-product-img">
   </div>
 
-</footer>
-<!-- footer 1 close -->
+  <!-- Features -->
+  <section class="story-features" id="features">
+    <div class="story-feature-card">
+      <div class="story-feature-icon">🎵</div>
+      <h4>Deep bass</h4>
+      <p>Custom-tuned 10mm drivers deliver powerful low end you can feel.</p>
+    </div>
+    <div class="story-feature-card">
+      <div class="story-feature-icon">🔇</div>
+      <h4>Noise isolating</h4>
+      <p>Passive noise isolation blocks out the world so you stay in the zone.</p>
+    </div>
+    <div class="story-feature-card">
+      <div class="story-feature-icon">⚡</div>
+      <h4>Rapid charge</h4>
+      <p>10 minutes of charge gives you 2 hours of playback. Never miss a beat.</p>
+    </div>
+  </section>
 
-<!-- footer2 -->
-<div class="foot">
+  <!-- Specs -->
+  <div class="story-specs">
+    <div class="story-spec"><div class="story-spec-val">24h</div><div class="story-spec-label">Battery life</div></div>
+    <div class="story-spec"><div class="story-spec-val">IPX4</div><div class="story-spec-label">Water resistant</div></div>
+    <div class="story-spec"><div class="story-spec-val">10mm</div><div class="story-spec-label">Driver size</div></div>
+    <div class="story-spec"><div class="story-spec-val">6h</div><div class="story-spec-label">Single charge</div></div>
+  </div>
 
- <p class="text-center text-white pt-2">
-  <span>&copy; 2025</span>
-  <span>Developed by: Dhruv Mehta</span>
-</p>
+  <!-- Story 2 -->
+  <section class="story-section">
+    <div class="story-label">Designed for life</div>
+    <h2 class="story-heading">Sweat-proof. Drop-proof. Life-proof.</h2>
+    <p class="story-text">With IPX4 water resistance and a reinforced cable, Smokin' Buds handle whatever you throw at them. Rain, sweat, or an accidental tug — they stay in your ears and keep playing.</p>
+  </section>
 
+  <!-- Buy CTA -->
+  <section class="story-buy" id="buy">
+    <h2 class="story-buy-title">Get yours today.</h2>
+    <p class="story-buy-sub">Free shipping on orders above ₹999</p>
+    <button class="story-btn-white" data-bs-toggle="modal" data-bs-target="#buyModal">Buy Now — ₹2,999</button>
+  </section>
 
-</div>
-<!-- footer2 close -->
+  <!-- Modal -->
+  <div class="modal fade" id="buyModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Confirm Purchase — Smokin' Buds</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary mb-1">Price: ₹2,999</p>
+          <input type="email" id="buyerEmail" class="form-control mt-3" placeholder="Enter your email" required>
+          <div id="purchaseResponse" class="mt-3 text-center text-success"></div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="story-btn-white w-100" id="confirmPurchase">Confirm Purchase</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="position-relative mt-2">
+    <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100 footer-img" alt="Footer">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4">
+      <img src="/css/images/flogo.svg" class="p-2" alt="Footer Logo" height="50px">
+      <h4>Stay Connected</h4>
+      <ul class="p-2" style="list-style: none;">
+        <h2>Information</h2>
+        <li>Follow us on Social Media</li>
+        <li>Imported / Marketed By</li>
+        <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
+        <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli</li>
+        <li>Nehru Place, New Delhi - 110019</li>
+        <li>PAN: AAECB6490N</li>
+        <li>Email: customercare@brandeyes.in</li>
+        <li>Phone: 01142700400</li>
+        <li>Monday to Friday — 10:00AM to 04:00PM</li>
+        <div class="d-flex">
+          <li class="p-3"><img src="/css/images/instalogo.png" alt="Instagram" height="35px"></li>
+          <li class="p-3"><img src="/css/images/youtubelogo.png" alt="YouTube" height="35px"></li>
+          <li class="p-3"><img src="/css/images/facebooklogo.png" alt="Facebook" height="35px"></li>
+          <li class="p-3"><img src="/css/images/xlogo.png" alt="X" height="35px"></li>
+          <li class="p-3"><img src="/css/images/chatlogo.png" alt="Chat" height="35px"></li>
+        </div>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="foot">
+    <p class="text-center text-white pt-2">
+      <span>&copy; 2025</span>
+      <span>Developed by: Dhruv Mehta</span>
+    </p>
+  </div>
+  <!-- Footer Close --> 
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function scrollToBuy() { document.getElementById('buy').scrollIntoView({ behavior: 'smooth' }); }
+    function scrollToFeatures() { document.getElementById('features').scrollIntoView({ behavior: 'smooth' }); }
+
+    document.getElementById('confirmPurchase').addEventListener('click', async () => {
+      const email = document.getElementById('buyerEmail').value;
+      if (!email) return alert('Please enter your email!');
+      const res = await fetch('/purchase', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, product_name: "Smokin' Buds", price: 2999 })
+      });
+      const msg = await res.text();
+      document.getElementById('purchaseResponse').innerText = msg;
+      document.getElementById('buyerEmail').value = '';
+    });
+  </script>
+</body>
+</html>

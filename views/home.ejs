@@ -1,825 +1,526 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-   <%-  include('headerfiles.ejs')  %>
-   <link rel="stylesheet" href="/css/style.css">
-   <link rel="stylesheet" href="/css/script.js">
-  </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <%- include('headerfiles.ejs') %>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
 
-  <body class="" style="font-family:sans-serif;">
+<body>
+
+  <!-- NavBar -->
+  <nav class="navbar navbar-expand-lg" style="background-color: rgb(0,0,0);" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="/css/images/sklog10.jpeg" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/about">About</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- NavBar Close -->
 
 
- <!-- NavBar -->
-<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="/">
-      <img src="/css/images/sklog10.jpeg" alt="Logo" width="200" height="350">
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+  <!-- Hero Heading -->
+  <div class="hero-heading text-center text-white py-5">
+    <h1 class="display-4 fw-bold">Experience the Real Sound</h1>
+    <p class="lead">Premium audio gadgets designed to elevate your lifestyle.</p>
+    <button type="button" class="btn btn-primary p-2" data-bs-toggle="modal" data-bs-target="#soundModal">
+      EXPERIENCE SOUND
     </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color: white;" href="/">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color: white;" href="/contact">Contact</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color: white;" href="/about">About</a>
-        </li>
-        <!-- <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
-            aria-expanded="false" style="color: white;">
-            User
-          </a> -->
-          <!-- <ul class="dropdown-menu" aria-labelledby="navbarDropdown"style="background-color:silver;"> -->
-            <!-- <li><a class="dropdown-item" style="color: aliceblue;" href="/user/login">Login</a></li> -->
-            <!-- <li><a class="dropdown-item" style="color: aliceblue;" href="/user/signup">SignUp</a></li> -->
-        
-          <!-- </ul> -->
-        </li>
-      </ul>
-
-     
-    </div>
   </div>
-</nav>
-<!-- NavBar Close -->
+  <!-- Hero Heading Close -->
 
 
+  <!-- Modal -->
+  <div class="modal fade" id="soundModal" tabindex="-1" aria-labelledby="soundModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content modal-custom">
 
-
-<!-- 2 Heading -->
-
-<div class="text-center text-white py-5" style="background: linear-gradient(#000000cc, #000000cc), url('/images/bgWallpaper.webp'); background-size: cover;">
-  <h1 class="display-4 fw-bold text-white">Experience the Real Sound</h1>
-  <p class="lead">Premium audio gadgets designed to elevate your lifestyle.</p>
-  <!-- 2 Heading close-->
-
-  <!-- Button trigger modal -->
-  <button type="button" class="btn btn-primary p-2" data-bs-toggle="modal" data-bs-target="#soundModal"style="background-color:blue;">
-    EXPERIENCE SOUND
-  </button>
-</div>
-<!-- Button trigger modal close -->
- 
-<!-- Enhanced Modal with Product Carousel -->
-<div class="modal fade" id="soundModal" tabindex="-1" aria-labelledby="soundModalLabel" aria-hidden="true">     
-  <div class="modal-dialog modal-xl modal-dialog-centered">
-    <div class="modal-content bg-dark text-white" style="border: 2px solid rgba(33,128,141,0.3); border-radius: 25px; box-shadow: 0 25px 50px rgba(0,0,0,0.5);">
-      
-      <!-- Modal Header -->
-      <div class="modal-header border-0" style="padding: 30px 40px 20px;">
-        <h5 class="modal-title" id="soundModalLabel"style="color:white;">Hear Skullcandy's Power</h5>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
-      </div>
-      
-      <!-- Modal Body with Product Carousel -->
-      <div class="modal-body">
-        
-        <!-- Product Carousel -->
-        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel" style="margin-bottom: 30px;">
-          
-          <!-- Carousel Indicators -->
-          <div class="carousel-indicators" style="bottom: -40px;">
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(33,128,141,0.8); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-          </div>
-
-          <!-- Carousel Items -->
-          <div class="carousel-inner" style="border-radius: 20px; overflow: hidden;">
-            
-            <!-- Product 1 -->
-            <div class="carousel-item active">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(33,128,141,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/headphone1.webp" alt="Premium Headphones" class="rounded-3" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover;">
-                </div>
-                <div class="col-md-6" style="padding-left: 30px;">
-                  <h3 style="color: #33808d; font-weight: 700; margin-bottom: 20px;">Premium Wireless Headphones</h3>
-                  <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">Feel the deep bass and crystal-clear highs with advanced noise cancellation technology. Perfect for audiophiles who demand perfection.</p>
-                  <div class="border border-1 rounded-3 pt-3" style="background: linear-gradient(#000000cc, #000000cc); padding: 15px;">
-                    <p><i> Features: Active Noise Cancelling, 40-hour battery, Premium comfort</i></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Product 2 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(126,12,12,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/C2.jpeg" alt="Smokin Buds" class="rounded-3" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover;">
-                </div>
-                <div class="col-md-6" style="padding-left: 30px;">
-                  <h3 style="color: #7e0c0c; font-weight: 700; margin-bottom: 20px;">Smokin' Buds Wireless</h3>
-                  <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">Compact design meets powerful sound. Experience true wireless freedom with these premium earbuds designed for active lifestyles.</p>
-                  <div class="border border-1 rounded-3 pt-3" style="background: linear-gradient(#000000cc, #000000cc); padding: 15px;">
-                    <p><i> Features: Sweat-resistant, 24-hour total battery, Rapid charge</i></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Product 3 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(2,12,99,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/c90.webp" alt="Hesh Evo" class="rounded-3" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover;">
-                </div>
-                <div class="col-md-6" style="padding-left: 30px;">
-                  <h3 style="color: #020c63; font-weight: 700; margin-bottom: 20px;">Hesh Evo Gaming</h3>
-                  <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">Evolution of gaming audio with immersive 3D sound, crystal-clear communication, and all-day comfort for serious gamers.</p>
-                  <div class="border border-1 rounded-3 pt-3" style="background: linear-gradient(#000000cc, #000000cc); padding: 15px;">
-                    <p><i>🎮 Features: 3D Audio, Gaming microphone, RGB lighting</i></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Product 4 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(33,128,141,0.1), rgba(126,12,12,0.1)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/sc10.jpeg" alt="Hesh ANC" class="rounded-3" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover;">
-                </div>
-                <div class="col-md-6" style="padding-left: 30px;">
-                  <h3 style="color: #33808d; font-weight: 700; margin-bottom: 20px;">Hesh ANC Professional</h3>
-                  <p style="color: rgba(255,255,255,0.9); margin-bottom: 20px;">Professional-grade noise cancelling meets studio-quality sound. The ultimate choice for professionals and music enthusiasts.</p>
-                  <div class="border border-1 rounded-3 pt-3" style="background: linear-gradient(#000000cc, #000000cc); padding: 15px;">
-                    <p><i>💎 Features: Premium ANC, Studio drivers, Luxury materials</i></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Navigation Controls -->
-          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev" style="width: 50px; left: -60px;">
-            <span class="carousel-control-prev-icon"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next" style="width: 50px; right: -60px;">
-            <span class="carousel-control-next-icon"></span>
-          </button>
+        <!-- Modal Header -->
+        <div class="modal-header border-0 modal-header-custom">
+          <h5 class="modal-title modal-title-custom" id="soundModalLabel">🎧 Experience Skullcandy's Power</h5>
+          <button type="button" class="btn-close modal-close-custom" data-bs-dismiss="modal"></button>
         </div>
 
-        <!-- Original Audio Section -->
-        <div class="border border-1 rounded-3 pt-3" style="background: linear-gradient(#000000cc, #000000cc); margin-top: 30px;">
-          <p><i>Feel the deep bass and crisp highs with Skullcandy's signature sound.<br> Perfect for music lovers who want style, comfort, and powerful performance.</i></p>
-        </div>
-        
-        <br>
-        <audio id="playaudio" src="css/audio/rolex_bgm.mp3"></audio>
-        <div class="d-grid gap-2">
-          <button type="button" class="btn btn-primary m-0 border: 2px solid white;" style="background-color:blue;" onclick="playSound()">Experience Sound</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+        <!-- Modal Body -->
+        <div class="modal-body modal-body-custom">
 
-<script>
-function playSound() {
-  var audio = document.getElementById('playaudio');
-  if (audio.paused) {
-    audio.play();
-  } else {
-    audio.pause();
-    audio.currentTime = 0;
-  }
-}
+          <!-- Product Carousel -->
+          <div id="productCarousel" class="carousel slide carousel-custom" data-bs-ride="carousel">
 
-// Auto-slide product carousel every 4 seconds
-document.addEventListener('DOMContentLoaded', function() {
-  var productCarousel = new bootstrap.Carousel(document.getElementById('productCarousel'), {
-    interval: 4000,
-    wrap: true,
-    pause: 'hover'
-  });
-});
-</script>
+            <!-- Indicators -->
+            <div class="carousel-indicators modal-indicators">
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active modal-indicator-active"></button>
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" class="modal-indicator"></button>
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" class="modal-indicator"></button>
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3" class="modal-indicator"></button>
+            </div>
 
+            <!-- Carousel Items -->
+            <div class="carousel-inner rounded-carousel">
 
-<!-- Enhanced Modal with Product Carousel -->
-<div class="modal fade" id="soundModal" tabindex="-1" aria-labelledby="soundModalLabel" aria-hidden="true">     
-  <div class="modal-dialog modal-xl modal-dialog-centered">
-    <div class="modal-content" style="background: linear-gradient(135deg, rgba(15,13,13,0.95), rgba(25,23,23,0.95)); border: 2px solid rgba(33,128,141,0.3); border-radius: 25px; backdrop-filter: blur(15px); box-shadow: 0 25px 50px rgba(0,0,0,0.5);">
-      
-      <!-- Modal Header -->
-      <div class="modal-header border-0" style="padding: 30px 40px 20px; background: linear-gradient(90deg, rgba(33,128,141,0.1), transparent, rgba(33,128,141,0.1));">
-        <h5 class="modal-title" id="soundModalLabel" style="color: transparent; background: linear-gradient(45deg, #ffffff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-size: 2rem; font-weight: 800; letter-spacing: 1px;">🎧 Experience Skullcandy's Power</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" style="background: rgba(255,255,255,0.2); border-radius: 50%; padding: 10px; opacity: 0.8; filter: invert(1);"></button>
-      </div>
-      
-      <!-- Modal Body with Product Carousel -->
-      <div class="modal-body" style="padding: 20px 40px 40px;">
-        
-        <!-- Product Carousel -->
-        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel" style="margin-bottom: 30px;">
-          
-          <!-- Carousel Indicators -->
-          <div class="carousel-indicators" style="bottom: -40px;">
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(33,128,141,0.8); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-            <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.4); border: none; margin: 0 8px;"></button>
-          </div>
-
-          <!-- Carousel Items -->
-          <div class="carousel-inner" style="border-radius: 20px; overflow: hidden;">
-            
-            <!-- Product 1 -->
-            <div class="carousel-item active">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(33,128,141,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/C6.webp" alt="Premium Headphones" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.3); border: 3px solid rgba(255,255,255,0.1);">
-                </div>
-                <div class="col-md-6" style="color: white; text-align: left; padding-left: 30px;">
-                  <h3 style="color: #33808d; font-weight: 700; margin-bottom: 20px; font-size: 1.8rem;">Premium Wireless Headphones</h3>
-                  <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">Feel the deep bass and crystal-clear highs with advanced noise cancellation technology. Perfect for audiophiles who demand perfection.</p>
-                  <div style="background: rgba(33,128,141,0.2); padding: 15px; border-radius: 15px; border-left: 4px solid #33808d;">
-                    <p style="margin: 0; font-style: italic; color: rgba(255,255,255,0.8);">✨ Features: Active Noise Cancelling, 40-hour battery, Premium comfort</p>
+              <!-- Product 1 -->
+              <div class="carousel-item active">
+                <div class="row align-items-center modal-product-row modal-product-teal">
+                  <div class="col-md-6 text-center">
+                    <img src="/css/images/C6.webp" alt="Premium Headphones" class="modal-product-img">
+                  </div>
+                  <div class="col-md-6 modal-product-text">
+                    <h3 class="modal-product-title" style="color:#33808d;">Premium Wireless Headphones</h3>
+                    <p class="modal-product-desc">Feel the deep bass and crystal-clear highs with advanced noise cancellation. Perfect for audiophiles.</p>
+                    <div class="modal-feature-box modal-feature-teal">
+                      <p class="modal-feature-text">✨ Features: Active Noise Cancelling, 40-hour battery, Premium comfort</p>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Product 2 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(126,12,12,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/C2.jpeg" alt="Smokin Buds" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.3); border: 3px solid rgba(255,255,255,0.1);">
-                </div>
-                <div class="col-md-6" style="color: white; text-align: left; padding-left: 30px;">
-                  <h3 style="color: #7e0c0c; font-weight: 700; margin-bottom: 20px; font-size: 1.8rem;">Smokin' Buds Wireless</h3>
-                  <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">Compact design meets powerful sound. Experience true wireless freedom with these premium earbuds designed for active lifestyles.</p>
-                  <div style="background: rgba(126,12,12,0.2); padding: 15px; border-radius: 15px; border-left: 4px solid #7e0c0c;">
-                    <p style="margin: 0; font-style: italic; color: rgba(255,255,255,0.8);">🔥 Features: Sweat-resistant, 24-hour total battery, Rapid charge</p>
+              <!-- Product 2 -->
+              <div class="carousel-item">
+                <div class="row align-items-center modal-product-row modal-product-red">
+                  <div class="col-md-6 text-center">
+                    <img src="/css/images/C2.jpeg" alt="Smokin Buds" class="modal-product-img">
+                  </div>
+                  <div class="col-md-6 modal-product-text">
+                    <h3 class="modal-product-title" style="color:#7e0c0c;">Smokin' Buds Wireless</h3>
+                    <p class="modal-product-desc">Compact design meets powerful sound. True wireless freedom for active lifestyles.</p>
+                    <div class="modal-feature-box modal-feature-red">
+                      <p class="modal-feature-text">🔥 Features: Sweat-resistant, 24-hour battery, Rapid charge</p>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Product 3 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(2,12,99,0.1), rgba(0,0,0,0.3)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/c90.webp" alt="Hesh Evo" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.3); border: 3px solid rgba(255,255,255,0.1);">
-                </div>
-                <div class="col-md-6" style="color: white; text-align: left; padding-left: 30px;">
-                  <h3 style="color: #020c63; font-weight: 700; margin-bottom: 20px; font-size: 1.8rem;">Hesh Evo Gaming</h3>
-                  <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">Evolution of gaming audio with immersive 3D sound, crystal-clear communication, and all-day comfort for serious gamers.</p>
-                  <div style="background: rgba(2,12,99,0.2); padding: 15px; border-radius: 15px; border-left: 4px solid #020c63;">
-                    <p style="margin: 0; font-style: italic; color: rgba(255,255,255,0.8);">🎮 Features: 3D Audio, Gaming microphone, RGB lighting</p>
+              <!-- Product 3 -->
+              <div class="carousel-item">
+                <div class="row align-items-center modal-product-row modal-product-blue">
+                  <div class="col-md-6 text-center">
+                    <img src="/css/images/c90.webp" alt="Hesh Evo" class="modal-product-img">
+                  </div>
+                  <div class="col-md-6 modal-product-text">
+                    <h3 class="modal-product-title" style="color:#020c63;">Hesh Evo Gaming</h3>
+                    <p class="modal-product-desc">Immersive 3D sound, crystal-clear communication, all-day comfort for serious gamers.</p>
+                    <div class="modal-feature-box modal-feature-blue">
+                      <p class="modal-feature-text">🎮 Features: 3D Audio, Gaming microphone, RGB lighting</p>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
 
-            <!-- Product 4 -->
-            <div class="carousel-item">
-              <div class="row align-items-center" style="background: linear-gradient(135deg, rgba(33,128,141,0.1), rgba(126,12,12,0.1)); border-radius: 20px; padding: 30px; margin: 10px;">
-                <div class="col-md-6 text-center">
-                  <img src="/css/images/sc10.jpeg" alt="Hesh ANC" style="width: 100%; max-width: 400px; height: 300px; object-fit: cover; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.3); border: 3px solid rgba(255,255,255,0.1);">
-                </div>
-                <div class="col-md-6" style="color: white; text-align: left; padding-left: 30px;">
-                  <h3 style="background: linear-gradient(45deg, #33808d, #7e0c0c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 700; margin-bottom: 20px; font-size: 1.8rem;">Hesh ANC Professional</h3>
-                  <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">Professional-grade noise cancelling meets studio-quality sound. The ultimate choice for professionals and music enthusiasts.</p>
-                  <div style="background: linear-gradient(45deg, rgba(33,128,141,0.1), rgba(126,12,12,0.1)); padding: 15px; border-radius: 15px; border-left: 4px solid #33808d;">
-                    <p style="margin: 0; font-style: italic; color: rgba(255,255,255,0.8);">💎 Features: Premium ANC, Studio drivers, Luxury materials</p>
+              <!-- Product 4 -->
+              <div class="carousel-item">
+                <div class="row align-items-center modal-product-row modal-product-mixed">
+                  <div class="col-md-6 text-center">
+                    <img src="/css/images/sc10.jpeg" alt="Hesh ANC" class="modal-product-img">
+                  </div>
+                  <div class="col-md-6 modal-product-text">
+                    <h3 class="modal-product-title modal-product-gradient">Hesh ANC Professional</h3>
+                    <p class="modal-product-desc">Professional-grade noise cancelling meets studio-quality sound.</p>
+                    <div class="modal-feature-box modal-feature-mixed">
+                      <p class="modal-feature-text">💎 Features: Premium ANC, Studio drivers, Luxury materials</p>
+                    </div>
                   </div>
                 </div>
               </div>
+
             </div>
 
-          </div>
-
-          <!-- Navigation Controls -->
-          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev" style="width: 50px; left: -60px;">
-            <div style="background: rgba(33,128,141,0.8); border-radius: 50%; padding: 12px; transition: all 0.3s ease;">
-              <span class="carousel-control-prev-icon" style="filter: invert(1);"></span>
-            </div>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next" style="width: 50px; right: -60px;">
-            <div style="background: rgba(33,128,141,0.8); border-radius: 50%; padding: 12px; transition: all 0.3s ease;">
-              <span class="carousel-control-next-icon" style="filter: invert(1);"></span>
-            </div>
-          </button>
-        </div>
-
-        <!-- Audio Experience Section -->
-        <div style="background: linear-gradient(135deg, rgba(33,128,141,0.1), rgba(0,0,0,0.2)); border-radius: 20px; padding: 30px; margin-top: 50px; border: 2px solid rgba(33,128,141,0.3);">
-          <h4 style="color: #33808d; font-weight: 700; margin-bottom: 20px; text-align: center; font-size: 1.6rem;">🎵 Immerse Yourself in Pure Audio</h4>
-          <p style="color: rgba(255,255,255,0.9); text-align: center; margin-bottom: 25px; font-size: 1.1rem; line-height: 1.6;">Experience the signature Skullcandy sound that has defined a generation. Click below to hear the difference.</p>
-          
-          <audio id="playaudio" src="css/audio/rolex_bgm.mp3"></audio>
-          
-          <div class="text-center">
-            <button type="button" class="btn btn-primary" onclick="playSound()" style="
-              background: linear-gradient(135deg, #33808d, #29748c); 
-              border: 2px solid rgba(255,255,255,0.2); 
-              border-radius: 25px; 
-              padding: 12px 30px; 
-              font-size: 1.1rem; 
-              font-weight: 600; 
-              text-transform: uppercase; 
-              letter-spacing: 1px; 
-              transition: all 0.3s ease; 
-              box-shadow: 0 8px 20px rgba(33,128,141,0.3);
-            " onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 25px rgba(33,128,141,0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(33,128,141,0.3)'">
-              🎧 EXPERIENCE SOUND NOW
+            <!-- Nav Controls -->
+            <button class="carousel-control-prev modal-carousel-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+              <div class="modal-carousel-btn">
+                <span class="carousel-control-prev-icon"></span>
+              </div>
+            </button>
+            <button class="carousel-control-next modal-carousel-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+              <div class="modal-carousel-btn">
+                <span class="carousel-control-next-icon"></span>
+              </div>
             </button>
           </div>
-        </div>
-        
-      </div>
-    </div>
-  </div>
-</div>
+          <!-- Product Carousel Close -->
 
-<style>
-@keyframes float {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-20px) rotate(180deg); }
-}
-
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-/* Carousel auto-slide */
-#productCarousel .carousel-item {
-  transition: transform 0.8s ease-in-out;
-}
-</style>
-
-<script>
-function playSound() {
-  var audio = document.getElementById('playaudio');
-  if (audio.paused) {
-    audio.play();
-  } else {
-    audio.pause();
-    audio.currentTime = 0;
-  }
-}
-
-// Auto-slide product carousel
-document.addEventListener('DOMContentLoaded', function() {
-  var productCarousel = new bootstrap.Carousel(document.getElementById('productCarousel'), {
-    interval: 4000,
-    wrap: true,
-    pause: 'hover'
-  });
-});
-</script>
-
-
-
-<!-- 3 NavBar -->
-<nav class="navbar sticky-bottom bg-primary body-tertiary data-bs-theme=dark">
-  <div class="container-fluid p-2 m-1">
-  
-
-  
-   
-    <!-- Headphones -->
-<button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasHeadphones" aria-controls="offcanvasHeadphones">Headphones</button>
-<div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasHeadphones">
-     
-  <div class="offcanvas-body">
-       
-
-    <ul>
-       <h1 class="display-6 "style="color:white;">HEADPHONES</h1>
-      
-      <li class=" p-1"><a href="/hector">THE HECTOR'S EDITION</a></li>
-      
-    </ul>
-   
-  </div>
-</div>
-
-    
-
-
-
-   <!-- Earbuds -->
-<button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasEarbuds" aria-controls="offcanvasHeadphones">Earbuds</button>
-<div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasEarbuds">
-     
-  <div class="offcanvas-body">
-    <ul>
-       <h1 class="display-6 "style="color:white;">EARBUDS</h1>
-      <li class= "p-1" ><a href="/ackerman">ACKERMAN's EDITION</a></li>
-      
-    </ul>
-  </div>
-</div>
-        
-
-
-
-   
-      <!-- Gaming -->
-<button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasGaming" aria-controls="offcanvasGaming">Gaming</button>
-<div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasGaming">
-  <div class="offcanvas-body">
-    <ul>
-      <h1 class="display-6"style="color:white;">Gaming</h1>
-      <li class=" p-1"><a href="/joker">THE MELIODAS Gaming SETS</a></li>
-      
-    </ul>
-  </div>
-</div>
-
-  
-
-
-
-
-
-</nav>
-<!-- 3 navBar -->
-
-
-
-<!-- Carousel -->
-<!-- Enhanced Carousel -->
-<div id="carouselExample" class="carousel slide" data-bs-ride="carousel" style="position: relative; overflow: hidden; border-radius: 0 0 30px 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.4);">
-  
-  <!-- Carousel Indicators -->
-  <div class="carousel-indicators" style="bottom: 30px;">
-    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" style="width: 50px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.7); border: none; margin: 0 8px; transition: all 0.3s ease;"></button>
-    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" style="width: 50px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.4); border: none; margin: 0 8px; transition: all 0.3s ease;"></button>
-    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" style="width: 50px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.4); border: none; margin: 0 8px; transition: all 0.3s ease;"></button>
-  </div>
-
-  <!-- Carousel Inner -->
-  <div class="carousel-inner" style="border-radius: 0 0 30px 30px; overflow: hidden;">
-    
-    <!-- Slide 1 -->
-    <div class="carousel-item active" style="position: relative;">
-      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-           class="d-block w-100" 
-           alt="Premium Headphones" 
-           style="height: 100vh; object-fit: cover; filter: brightness(0.8) contrast(1.1);">
-      
-      <!-- Overlay Gradient -->
-      <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(33,128,141,0.2), rgba(0,0,0,0.6));"></div>
-      
-      <!-- Content Overlay -->
-      <div class="carousel-caption" style="bottom: 150px; left: 50px; right: 50px; text-align: left; z-index: 3;">
-        <h1 style="font-size: 4rem; font-weight: 800; color: #fff; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); margin-bottom: 20px; letter-spacing: 2px; background: linear-gradient(45deg, #fff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">PREMIUM AUDIO</h1>
-        <p style="font-size: 1.3rem; color: rgba(255,255,255,0.9); margin-bottom: 30px; text-shadow: 2px 2px 8px rgba(0,0,0,0.6); line-height: 1.6;">Experience sound like never before with our premium headphone collection</p>
-        
-      </div>
-    </div>
-
-    <!-- Slide 2 -->
-    <div class="carousel-item" style="position: relative;">
-      <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-           class="d-block w-100" 
-           alt="Wireless Earbuds" 
-           style="height: 100vh; object-fit: cover; filter: brightness(0.8) contrast(1.1);">
-      
-      <!-- Overlay Gradient -->
-      <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(126,12,12,0.2), rgba(0,0,0,0.6));"></div>
-      
-      <!-- Content Overlay -->
-      <div class="carousel-caption" style="bottom: 150px; left: 50px; right: 50px; text-align: center; z-index: 3;">
-        <h1 style="font-size: 4rem; font-weight: 800; color: #fff; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); margin-bottom: 20px; letter-spacing: 2px;">WIRELESS FREEDOM</h1>
-        <p style="font-size: 1.3rem; color: rgba(255,255,255,0.9); margin-bottom: 30px; text-shadow: 2px 2px 8px rgba(0,0,0,0.6); line-height: 1.6;">Cut the cord and embrace true wireless audio technology</p>
-      </div>
-    </div>
-
-    <!-- Slide 3 -->
-    <div class="carousel-item" style="position: relative;">
-      <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-           class="d-block w-100" 
-           alt="Gaming Headset" 
-           style="height: 100vh; object-fit: cover; filter: brightness(0.8) contrast(1.1);">
-      
-      <!-- Overlay Gradient -->
-      <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(2,12,99,0.2), rgba(0,0,0,0.6));"></div>
-      
-      <!-- Content Overlay -->
-      <div class="carousel-caption" style="bottom: 150px; left: 50px; right: 50px; text-align: right; z-index: 3;">
-        <h1 style="font-size: 4rem; font-weight: 800; color: #fff; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); margin-bottom: 20px; letter-spacing: 2px;">GAMING ELITE</h1>
-        <p style="font-size: 1.3rem; color: rgba(255,255,255,0.9); margin-bottom: 30px; text-shadow: 2px 2px 8px rgba(0,0,0,0.6); line-height: 1.6;">Professional gaming headsets for competitive advantage</p>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Navigation Controls -->
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev" style="width: 80px; opacity: 0.8; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">
-    <div style="background: rgba(255,255,255,0.2); border-radius: 50%; padding: 15px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1);">
-      <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: invert(1);"></span>
-    </div>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next" style="width: 80px; opacity: 0.8; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">
-    <div style="background: rgba(255,255,255,0.2); border-radius: 50%; padding: 15px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1);">
-      <span class="carousel-control-next-icon" aria-hidden="true" style="filter: invert(1);"></span>
-    </div>
-    <span class="visually-hidden">Next</span>
-  </button>
-
-</div>
-
-<script>
-// Auto-slide every 5 seconds
-document.addEventListener('DOMContentLoaded', function() {
-  var carousel = new bootstrap.Carousel(document.getElementById('carouselExample'), {
-    interval: 5000,
-    wrap: true,
-    pause: 'hover'
-  });
-});
-</script>
-
-
-<!-- Heading -->
-<div class="container-fluid p-0 m-0">
-  <h3 class="text-center text-white py-3 display-5 mt-5" style="background: linear-gradient(rgb(126, 12, 12), rgb(2, 12, 99)); width: 100%; font-weight: 700; letter-spacing: 3px; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); border-bottom: 3px solid rgba(255,255,255,0.2); box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
-    SPECIAL PRODUCTS
-  </h3>
-</div>
-<!-- products -->
- <div class="row p-5 row-cols-sm-1 row-cols-md-2 row-cols-lg-4 g-4" style="padding: 40px; background: linear-gradient(135deg, rgba(15,13,13,0.95), rgba(25,23,23,0.95)); border-radius: 30px; margin: 20px 0;">
-
-  <!-- Product Card 1 -->
-  <div class="col-3 p-3" style="display: flex; align-items: stretch;">
-    <div class="border border-3 text-center w-100" style="border-radius: 30px; background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(0,0,0,0.3)); backdrop-filter: blur(15px); box-shadow: 0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1); border: 2px solid rgba(33,128,141,0.4); transition: all 0.4s ease; overflow: hidden; position: relative;" onmouseover="this.style.transform='translateY(-15px) rotateX(5deg)'; this.style.boxShadow='0 30px 60px rgba(0,0,0,0.4), 0 0 30px rgba(33,128,141,0.3)'" onmouseout="this.style.transform='translateY(0) rotateX(0)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)'">
-      <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, transparent, rgba(33,128,141,0.1), transparent); animation: rotate 8s linear infinite; pointer-events: none;"></div>
-      <div style="position: relative; z-index: 2; padding: 25px;">
-        <img src="/css/images/C2.jpeg" alt="Smokin Buds" class="rounded-4 mt-2 mb-3" style="width: 225px; height: 227px; object-fit: cover; border-radius: 25px; filter: brightness(1.1) contrast(1.1) saturate(1.2); transition: all 0.3s ease; border: 3px solid rgba(255,255,255,0.1); box-shadow: 0 10px 25px rgba(0,0,0,0.3);" onmouseover="this.style.filter='brightness(1.2) contrast(1.2) saturate(1.3)'; this.style.transform='scale(1.05)'" onmouseout="this.style.filter='brightness(1.1) contrast(1.1) saturate(1.2)'; this.style.transform='scale(1)'">
-        <h3 style="color: #fff; margin: 15px 0; font-size: 1.8rem; font-weight: 700; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); background: linear-gradient(45deg, #fff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px;">Smokin-<i style="color: #33808d; font-style: italic;">Buds</i></h3>
-        <p style="color: rgba(255,255,255,0.9); text-align: center; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6; text-shadow: 1px 1px 5px rgba(0,0,0,0.3); padding: 0 10px;">Premium wireless earbuds with crystal-clear audio and all-day comfort. Experience music like never before.</p>
-        <a href="/page1" style="text-decoration: none;">  
-          <button style="background: linear-gradient(135deg, #33808d, #29748c); color: white; padding: 12px 25px; border: none; border-radius: 25px; width: 90%; font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(33,128,141,0.3); position: relative; overflow: hidden;" onmouseover="this.style.background='linear-gradient(135deg, #29748c, #1d6b7a)'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 25px rgba(33,128,141,0.4)'" onmouseout="this.style.background='linear-gradient(135deg, #33808d, #29748c)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(33,128,141,0.3)'">
-            <span style="position: relative; z-index: 2;">KNOW MORE</span>
-          </button>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Product Card 2 -->
-  <div class="col-3 p-3" style="display: flex; align-items: stretch;">
-    <div class="border border-3 text-center w-100" style="border-radius: 30px; background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(0,0,0,0.3)); backdrop-filter: blur(15px); box-shadow: 0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1); border: 2px solid rgba(33,128,141,0.4); transition: all 0.4s ease; overflow: hidden; position: relative;" onmouseover="this.style.transform='translateY(-15px) rotateX(5deg)'; this.style.boxShadow='0 30px 60px rgba(0,0,0,0.4), 0 0 30px rgba(33,128,141,0.3)'" onmouseout="this.style.transform='translateY(0) rotateX(0)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)'">
-      <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, transparent, rgba(33,128,141,0.1), transparent); animation: rotate 8s linear infinite; pointer-events: none;"></div>
-      <div style="position: relative; z-index: 2; padding: 25px;">
-        <img src="/css/images/c90.webp" alt="Hesh Evo" class="rounded-4 mt-2 mb-3" style="width: 225px; height: 227px; object-fit: cover; border-radius: 25px; filter: brightness(1.1) contrast(1.1) saturate(1.2); transition: all 0.3s ease; border: 3px solid rgba(255,255,255,0.1); box-shadow: 0 10px 25px rgba(0,0,0,0.3);" onmouseover="this.style.filter='brightness(1.2) contrast(1.2) saturate(1.3)'; this.style.transform='scale(1.05)'" onmouseout="this.style.filter='brightness(1.1) contrast(1.1) saturate(1.2)'; this.style.transform='scale(1)'">
-        <h3 style="color: #fff; margin: 15px 0; font-size: 1.8rem; font-weight: 700; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); background: linear-gradient(45deg, #fff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px;">Hesh-<i style="color: #33808d; font-style: italic;">Evo</i></h3>
-        <p style="color: rgba(255,255,255,0.9); text-align: center; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6; text-shadow: 1px 1px 5px rgba(0,0,0,0.3); padding: 0 10px;">Evolution of sound with advanced noise isolation and powerful bass response for immersive listening.</p>
-        <a href="/page2" style="text-decoration: none;">
-          <button style="background: linear-gradient(135deg, #33808d, #29748c); color: white; padding: 12px 25px; border: none; border-radius: 25px; width: 90%; font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(33,128,141,0.3); position: relative; overflow: hidden;" onmouseover="this.style.background='linear-gradient(135deg, #29748c, #1d6b7a)'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 25px rgba(33,128,141,0.4)'" onmouseout="this.style.background='linear-gradient(135deg, #33808d, #29748c)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(33,128,141,0.3)'">
-            <span style="position: relative; z-index: 2;">KNOW MORE</span>
-          </button>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Product Card 3 -->
-  <div class="col-3 p-3" style="display: flex; align-items: stretch;">
-    <div class="border border-3 text-center w-100" style="border-radius: 30px; background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(0,0,0,0.3)); backdrop-filter: blur(15px); box-shadow: 0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1); border: 2px solid rgba(33,128,141,0.4); transition: all 0.4s ease; overflow: hidden; position: relative;" onmouseover="this.style.transform='translateY(-15px) rotateX(5deg)'; this.style.boxShadow='0 30px 60px rgba(0,0,0,0.4), 0 0 30px rgba(33,128,141,0.3)'" onmouseout="this.style.transform='translateY(0) rotateX(0)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)'">
-      <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, transparent, rgba(33,128,141,0.1), transparent); animation: rotate 8s linear infinite; pointer-events: none;"></div>
-      <div style="position: relative; z-index: 2; padding: 25px;">
-        <img src="/css/images/skuls2.jpg" alt="Pushin Active" class="rounded-4 mt-2 mb-3" style="width: 225px; height: 227px; object-fit: cover; border-radius: 25px; filter: brightness(1.1) contrast(1.1) saturate(1.2); transition: all 0.3s ease; border: 3px solid rgba(255,255,255,0.1); box-shadow: 0 10px 25px rgba(0,0,0,0.3);" onmouseover="this.style.filter='brightness(1.2) contrast(1.2) saturate(1.3)'; this.style.transform='scale(1.05)'" onmouseout="this.style.filter='brightness(1.1) contrast(1.1) saturate(1.2)'; this.style.transform='scale(1)'">
-        <h3 style="color: #fff; margin: 15px 0; font-size: 1.8rem; font-weight: 700; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); background: linear-gradient(45deg, #fff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px;">Pushin-<i style="color: #33808d; font-style: italic;">Active</i></h3>
-        <p style="color: rgba(255,255,255,0.9); text-align: center; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6; text-shadow: 1px 1px 5px rgba(0,0,0,0.3); padding: 0 10px;">Active lifestyle headphones designed for movement with sweat resistance and secure fit technology.</p>
-        <a href="/page3" style="text-decoration: none;">
-          <button style="background: linear-gradient(135deg, #33808d, #29748c); color: white; padding: 12px 25px; border: none; border-radius: 25px; width: 90%; font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(33,128,141,0.3); position: relative; overflow: hidden;" onmouseover="this.style.background='linear-gradient(135deg, #29748c, #1d6b7a)'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 25px rgba(33,128,141,0.4)'" onmouseout="this.style.background='linear-gradient(135deg, #33808d, #29748c)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(33,128,141,0.3)'">
-            <span style="position: relative; z-index: 2;">KNOW MORE</span>
-          </button>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Product Card 4 -->
-  <div class="col-3 p-3" style="display: flex; align-items: stretch;">
-    <div class="border border-3 text-center w-100" style="border-radius: 30px; background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(0,0,0,0.3)); backdrop-filter: blur(15px); box-shadow: 0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1); border: 2px solid rgba(33,128,141,0.4); transition: all 0.4s ease; overflow: hidden; position: relative;" onmouseover="this.style.transform='translateY(-15px) rotateX(5deg)'; this.style.boxShadow='0 30px 60px rgba(0,0,0,0.4), 0 0 30px rgba(33,128,141,0.3)'" onmouseout="this.style.transform='translateY(0) rotateX(0)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)'">
-      <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, transparent, rgba(33,128,141,0.1), transparent); animation: rotate 8s linear infinite; pointer-events: none;"></div>
-      <div style="position: relative; z-index: 2; padding: 25px;">
-        <img src="/css/images/sc10.jpeg" alt="Hesh ANC" class="rounded-4 mt-2 mb-3" style="width: 225px; height: 227px; object-fit: cover; border-radius: 25px; filter: brightness(1.1) contrast(1.1) saturate(1.2); transition: all 0.3s ease; border: 3px solid rgba(255,255,255,0.1); box-shadow: 0 10px 25px rgba(0,0,0,0.3);" onmouseover="this.style.filter='brightness(1.2) contrast(1.2) saturate(1.3)'; this.style.transform='scale(1.05)'" onmouseout="this.style.filter='brightness(1.1) contrast(1.1) saturate(1.2)'; this.style.transform='scale(1)'">
-        <h3 style="color: #fff; margin: 15px 0; font-size: 1.8rem; font-weight: 700; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); background: linear-gradient(45deg, #fff, #33808d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px;">Hesh-<i style="color: #33808d; font-style: italic;">ANC</i></h3>
-        <p style="color: rgba(255,255,255,0.9); text-align: center; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6; text-shadow: 1px 1px 5px rgba(0,0,0,0.3); padding: 0 10px;">Advanced Active Noise Cancelling technology meets premium comfort for distraction-free audio experience.</p>
-        <a href="/page4" style="text-decoration: none;">
-          <button style="background: linear-gradient(135deg, #33808d, #29748c); color: white; padding: 12px 25px; border: none; border-radius: 25px; width: 90%; font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; box-shadow: 0 8px 20px rgba(33,128,141,0.3); position: relative; overflow: hidden; margin-bottom: 10px;" onmouseover="this.style.background='linear-gradient(135deg, #29748c, #1d6b7a)'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0 12px 25px rgba(33,128,141,0.4)'" onmouseout="this.style.background='linear-gradient(135deg, #33808d, #29748c)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(33,128,141,0.3)'">
-            <span style="position: relative; z-index: 2;">KNOW MORE</span>
-          </button> 
-        </a>
-      </div>
-    </div>
-  </div>
-
-</div>
-<!-- Products Close -->
-  
-
-<!-- Heading -->
-<div class="container-fluid p-0 m-0">
-  <h3 class="text-center text-white m-0 py-3 display-5 mb-2" style="background: linear-gradient(rgb(34, 14, 126), rgb(143, 68, 7)); width: 100%;">
-    COLLECTIONS
-  </h3>
-</div>
-<!-- Heading close -->
-  
-<!-- images -->
- <!-- images -->
-<div class="container-wrapper" style="padding: 40px 20px; background: linear-gradient(135deg, rgba(15,13,13,0.9), rgba(45,43,43,0.9)); border-radius: 30px; margin: 20px 0;">
-    <div class="d-flex flex-wrap justify-content-center p-4" style="background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05)); border-radius: 25px; backdrop-filter: blur(10px); box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
-    
-      <div class="object-fit-contain border position-relative text-center m-3" style="border-radius: 30px; overflow: hidden; background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.2)); box-shadow: 0 15px 35px rgba(0,0,0,0.2); transition: transform 0.4s ease, box-shadow 0.4s ease; border: 2px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-10px) scale(1.02)'; this.style.boxShadow='0 25px 50px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.2)'">
-        <img src="/css/images/2part1.webp" width="450" height="400" class="rounded" alt="Limited Editions" style="border-radius: 25px; filter: brightness(0.8) contrast(1.2); transition: filter 0.3s ease; width: 100%; height: 400px; object-fit: cover;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(0,0,0,0.6)); border-radius: 25px;"></div>
-        <h3 class="position-absolute top-50 start-50 translate-middle text-white" style="font-size: 2.5rem; font-weight: 800; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); letter-spacing: 2px; line-height: 1.2; z-index: 2; background: linear-gradient(45deg, #fff, #f0f0f0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">EXPLORE <br> LIMITED <br> EDITIONS</h3>
-      </div>
-      
-      <div class="object-fit-contain border position-relative text-center m-3" style="border-radius: 30px; overflow: hidden; background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.2)); box-shadow: 0 15px 35px rgba(0,0,0,0.2); transition: transform 0.4s ease, box-shadow 0.4s ease; border: 2px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-10px) scale(1.02)'; this.style.boxShadow='0 25px 50px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.2)'">
-        <img src="/css/images/2part2.webp" width="450" height="400" class="rounded" alt="Triple Threat" style="border-radius: 25px; filter: brightness(0.8) contrast(1.2); transition: filter 0.3s ease; width: 100%; height: 400px; object-fit: cover;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(0,0,0,0.6)); border-radius: 25px;"></div>
-        <h3 class="position-absolute top-50 start-50 translate-middle text-white" style="font-size: 2.5rem; font-weight: 800; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); letter-spacing: 2px; line-height: 1.2; z-index: 2; background: linear-gradient(45deg, #fff, #f0f0f0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">SHOP<br>TRIPLE <br> THREAT</h3>
-      </div>
-      
-      <div class="object-fit-contain border position-relative text-center m-3" style="border-radius: 30px; overflow: hidden; background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.2)); box-shadow: 0 15px 35px rgba(0,0,0,0.2); transition: transform 0.4s ease, box-shadow 0.4s ease; border: 2px solid rgba(255,255,255,0.1);" onmouseover="this.style.transform='translateY(-10px) scale(1.02)'; this.style.boxShadow='0 25px 50px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.2)'">
-        <img src="/css/images/2part3.webp" width="450" height="400" class="rounded" alt="Earbuds" style="border-radius: 25px; filter: brightness(0.8) contrast(1.2); transition: filter 0.3s ease; width: 100%; height: 400px; object-fit: cover;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(0,0,0,0.4), rgba(0,0,0,0.6)); border-radius: 25px;"></div>
-        <h3 class="position-absolute top-50 start-50 translate-middle text-white" style="font-size: 2.5rem; font-weight: 800; text-shadow: 3px 3px 15px rgba(0,0,0,0.8); letter-spacing: 2px; line-height: 1.2; z-index: 2; background: linear-gradient(45deg, #fff, #f0f0f0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">SHOP<br>EARBUDS</h3>
-      </div>
-      
-    </div>
-</div>
-
-</div>
-<!-- images closed -->
-
-
-<!-- vIDEO Section -->
-<div class="video1 mb-5 mt-5">
-    <video src="/css/images/skullcandy video.mp4"  controls autoplay muted playsinline loop></video>
-</div>
-<!-- Video section -->
-
-    <!-- heading -->
-      <div class="heading10">
-      <h1 class="text-white display-5 text-center  p-3">JOIN THE COMMUNITY</h1>
-      </div>
-    <!-- heading close -->
-
-
-   <!-- community section -->   
-<div class="community d-flex flex-wrap gap-4 justify-content-center p-4">
-  
-  <!-- Card 1 -->
-  <div class="card mb-3 " style="max-width: 540px;border-radius: 20px;">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <img src="/css/images/3part1.webp" class="img-fluid rounded-start" alt="...">
-      </div>
-      <div class="col-md-8">
-        <div class="card-body">
-          <h5 class="card-title">Skull's Product</h5>
-          <p class="card-text">This is our Community</p>
-          <p class="card-text"><small class="text-body-secondary">Lorem ipsum dolor sit <br> amet consectetur adipisicing elit. Suscipit quos, veniam soluta expedita non rem velit maiores delectus exercitationem magnam?</small></p>
-          <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
-        
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Card 2 -->
-  <div class="card mb-3" style="max-width: 540px;border-radius: 20px;">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <img src="/css/images/3card2.webp" class="img-fluid rounded-start" alt="...">
-      </div>
-      <div class="col-md-8">
-        <div class="card-body">
-          <h5 class="card-title">Headshot Community</h5>
-          <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br> Voluptatum voluptates non repellat omnis doloribus ex reprehenderit quas excepturi molestias obcaecati.</p>
-          <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
-          
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Card 3 -->
-  <div class="card mb-3" style="max-width: 540px;border-radius: 20px;">
-    <div class="row g-0">
-      <div class="col-md-4">
-        <img src="/css/images/3card3.webp" class="img-fluid rounded-start" alt="...">
-      </div>
-      <div class="col-md-8">
-        <div class="card-body">
-          <h5 class="card-title">Earwear Community</h5>
-          <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ut alias repellendus accusamus sed vel nihil beatae molestias perferendis assumenda aut?</p>
-          <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
-          
-        </div>
-      </div>
-    </div>
-  </div>
-
-    <div class="card mb-3" style="max-width: 540px;border-radius: 20px;">
-  <div class="row g-0">
-    <div class="col-md-4 ">
-      <img src="/css/images/3card4.webp" class=" img-2 img-fluid rounded-start" alt="...">
-    </div>
-    <div class="col-md-8">
-      <div class="card-body">
-        <h5 class="card-title">Rocks d Xebec.</h5>
-        <p class="card-text"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Cumque quaerat corporis aliquam ratione praesentium. Molestiae vel praesentium laboriosam eligendi minima? </p>
-        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
-      
-      </div>
-    </div>
-  </div>
-</div>
-
-</div>
-<!-- community section close -->
-
-
-
-  <!-- footer 1-->
- 
-    
-   <footer class="position-relative">
-  <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
-  <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4 ">
-    <img src="/css/images/flogo.svg" class="p-2alt="height="50px">
-    <h4>Stay Connected</h4>
-    <ul class="p-2 "style="list-style: none;">
-      <h2>Information</h2>
-      <li>Follow us on Social Media</li>
-      <li>Imported / Marketed By</li>
-          <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
-          <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli </li>
-          <li>Nehru Place, New Delhi - 110019 </li>
-          <li>PAN: AAECB6490N </li>
-          <li>Email:customercare@brandeyes.in </li>
-          <li>Phone:01142700400li </li>
-          <li>Monday to Friday </li>
-          <li>10.00AM to 04.00PM</li>
-          <div class=""style="display: flex;">
-            <li class="p-3"><img src="/css/images/instalogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/youtubelogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/facebooklogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/xlogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/chatlogo.png" alt=""height="35px"></li>
+          <!-- Audio Section -->
+          <div class="modal-audio-section">
+            <h4 class="modal-audio-title">🎵 Immerse Yourself in Pure Audio</h4>
+            <p class="modal-audio-desc">Experience the signature Skullcandy sound that has defined a generation.</p>
+            <audio id="playaudio" src="css/audio/rolex_bgm.mp3"></audio>
+            <div class="text-center">
+              <button type="button" class="btn modal-sound-btn" onclick="playSound()">
+                🎧 EXPERIENCE SOUND NOW
+              </button>
+            </div>
           </div>
-         
-    </ul>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal Close -->
+
+
+  <!-- Bottom Navbar -->
+  <nav class="navbar sticky-bottom bg-primary">
+    <div class="container-fluid p-2 m-1">
+
+      <!-- Headphones -->
+      <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasHeadphones">Headphones</button>
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasHeadphones">
+        <div class="offcanvas-body">
+          <ul>
+            <h1 class="display-6" style="color:white;">HEADPHONES</h1>
+            <li class="p-1"><a href="/hector">THE HECTOR'S EDITION</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Earbuds -->
+      <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasEarbuds">Earbuds</button>
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasEarbuds">
+        <div class="offcanvas-body">
+          <ul>
+            <h1 class="display-6" style="color:white;">EARBUDS</h1>
+            <li class="p-1"><a href="/ackerman">ACKERMAN's EDITION</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Gaming -->
+      <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasGaming">Gaming</button>
+      <div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasGaming">
+        <div class="offcanvas-body">
+          <ul>
+            <h1 class="display-6" style="color:white;">Gaming</h1>
+            <li class="p-1"><a href="/joker">THE MELIODAS Gaming SETS</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+  <!-- Bottom Navbar Close -->
+
+
+  <!-- Hero Carousel -->
+  <div id="carouselExample" class="carousel slide hero-carousel" data-bs-ride="carousel">
+
+    <div class="carousel-indicators hero-indicators">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active hero-indicator-active"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" class="hero-indicator"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" class="hero-indicator"></button>
+    </div>
+
+    <div class="carousel-inner hero-carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active hero-slide">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=2070&q=80"
+          class="d-block w-100 hero-img" alt="Premium Headphones">
+        <div class="hero-overlay hero-overlay-teal"></div>
+        <div class="carousel-caption hero-caption hero-caption-left">
+          <h1 class="hero-title hero-title-gradient">PREMIUM AUDIO</h1>
+          <p class="hero-subtitle">Experience sound like never before with our premium headphone collection</p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item hero-slide">
+        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=2070&q=80"
+          class="d-block w-100 hero-img" alt="Wireless Earbuds">
+        <div class="hero-overlay hero-overlay-red"></div>
+        <div class="carousel-caption hero-caption hero-caption-center">
+          <h1 class="hero-title">WIRELESS FREEDOM</h1>
+          <p class="hero-subtitle">Cut the cord and embrace true wireless audio technology</p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item hero-slide">
+        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=2070&q=80"
+          class="d-block w-100 hero-img" alt="Gaming Headset">
+        <div class="hero-overlay hero-overlay-blue"></div>
+        <div class="carousel-caption hero-caption hero-caption-right">
+          <h1 class="hero-title">GAMING ELITE</h1>
+          <p class="hero-subtitle">Professional gaming headsets for competitive advantage</p>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev hero-carousel-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <div class="hero-nav-btn">
+        <span class="carousel-control-prev-icon"></span>
+      </div>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next hero-carousel-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <div class="hero-nav-btn">
+        <span class="carousel-control-next-icon"></span>
+      </div>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+  <!-- Hero Carousel Close -->
+
+
+  <!-- Special Products Heading -->
+  <div class="container-fluid p-0 m-0">
+    <h3 class="section-heading special-products-heading">SPECIAL PRODUCTS</h3>
   </div>
 
-</footer>
-<!-- footer 1 close -->
+  <!-- Product Cards -->
+  <div class="row row-cols-sm-1 row-cols-md-2 row-cols-lg-4 g-4 products-section">
 
-<!-- footer2 -->
-<div class="foot">
+    <!-- Card 1 -->
+    <div class="col p-3 d-flex align-items-stretch">
+      <div class="product-card">
+        <div class="product-card-glow"></div>
+        <div class="product-card-inner">
+          <img src="/css/images/C2.jpeg" alt="Smokin Buds" class="product-card-img rounded-4 mt-2 mb-3">
+          <h3 class="product-card-title">Smokin-<i>Buds</i></h3>
+          <p class="product-card-desc">Premium wireless earbuds with crystal-clear audio and all-day comfort. Experience music like never before.</p>
+          <a href="/page1" class="text-decoration-none">
+            <button class="product-card-btn">KNOW MORE</button>
+          </a>
+        </div>
+      </div>
+    </div>
 
- <p class="text-center text-white pt-2">
-  <span>&copy; 2025</span>
-  <span>Developed by: Dhruv Mehta</span>
-</p>
+    <!-- Card 2 -->
+    <div class="col p-3 d-flex align-items-stretch">
+      <div class="product-card">
+        <div class="product-card-glow"></div>
+        <div class="product-card-inner">
+          <img src="/css/images/c90.webp" alt="Hesh Evo" class="product-card-img rounded-4 mt-2 mb-3">
+          <h3 class="product-card-title">Hesh-<i>Evo</i></h3>
+          <p class="product-card-desc">Evolution of sound with advanced noise isolation and powerful bass response for immersive listening.</p>
+          <a href="/page2" class="text-decoration-none">
+            <button class="product-card-btn">KNOW MORE</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col p-3 d-flex align-items-stretch">
+      <div class="product-card">
+        <div class="product-card-glow"></div>
+        <div class="product-card-inner">
+          <img src="/css/images/skuls2.jpg" alt="Pushin Active" class="product-card-img rounded-4 mt-2 mb-3">
+          <h3 class="product-card-title">Pushin-<i>Active</i></h3>
+          <p class="product-card-desc">Active lifestyle headphones designed for movement with sweat resistance and secure fit technology.</p>
+          <a href="/page3" class="text-decoration-none">
+            <button class="product-card-btn">KNOW MORE</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col p-3 d-flex align-items-stretch">
+      <div class="product-card">
+        <div class="product-card-glow"></div>
+        <div class="product-card-inner">
+          <img src="/css/images/sc10.jpeg" alt="Hesh ANC" class="product-card-img rounded-4 mt-2 mb-3">
+          <h3 class="product-card-title">Hesh-<i>ANC</i></h3>
+          <p class="product-card-desc">Advanced Active Noise Cancelling technology meets premium comfort for distraction-free audio.</p>
+          <a href="/page4" class="text-decoration-none">
+            <button class="product-card-btn">KNOW MORE</button>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- Product Cards Close -->
 
 
-</div>
-<!-- footer2 close -->
+  <!-- Collections Heading -->
+  <div class="container-fluid p-0 m-0">
+    <h3 class="section-heading collections-heading">COLLECTIONS</h3>
+  </div>
 
-<script>
-  
-function playSound() {
-  let audio = document.getElementById("playaudio");
+  <!-- Collections Images -->
+  <div class="container-wrapper collections-section">
+    <div class="d-flex flex-wrap justify-content-center p-4 collections-inner">
 
-  // if sound is paused → play it
-  if (audio.paused) {
-    audio.play();
-  } else {
-    audio.pause();
-    audio.currentTime = 0; // resets to start
-  }
-}
+      <div class="collection-item border position-relative text-center m-3">
+        <img src="/css/images/2part1.webp" class="collection-img" alt="Limited Editions">
+        <div class="collection-overlay"></div>
+        <h3 class="collection-title position-absolute top-50 start-50 translate-middle">EXPLORE <br> LIMITED <br> EDITIONS</h3>
+      </div>
 
-</script>
+      <div class="collection-item border position-relative text-center m-3">
+        <img src="/css/images/2part2.webp" class="collection-img" alt="Triple Threat">
+        <div class="collection-overlay"></div>
+        <h3 class="collection-title position-absolute top-50 start-50 translate-middle">SHOP<br>TRIPLE <br> THREAT</h3>
+      </div>
+
+      <div class="collection-item border position-relative text-center m-3">
+        <img src="/css/images/2part3.webp" class="collection-img" alt="Earbuds">
+        <div class="collection-overlay"></div>
+        <h3 class="collection-title position-absolute top-50 start-50 translate-middle">SHOP<br>EARBUDS</h3>
+      </div>
+
+    </div>
+  </div>
+  <!-- Collections Close -->
+
+
+  <!-- Video Section -->
+  <div class="video1 mb-5 mt-5">
+    <video src="/css/images/skullcandy video.mp4" controls autoplay muted playsinline loop></video>
+  </div>
+
+
+  <!-- Community Heading -->
+  <div class="heading10">
+    <h1 class="text-white display-5 text-center p-3">JOIN THE COMMUNITY</h1>
+  </div>
+
+  <!-- Community Cards -->
+  <div class="community d-flex flex-wrap gap-4 justify-content-center p-4">
+
+    <div class="card community-card mb-3">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="/css/images/3part1.webp" class="img-fluid rounded-start" alt="Skull's Product">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">Skull's Product</h5>
+            <p class="card-text">This is our Community — where audio lovers connect and share their passion.</p>
+            <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card community-card mb-3">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="/css/images/3card2.webp" class="img-fluid rounded-start" alt="Headshot Community">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">Headshot Community</h5>
+            <p class="card-text">Gamers and audio enthusiasts sharing their best moments and setups.</p>
+            <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card community-card mb-3">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="/css/images/3card3.webp" class="img-fluid rounded-start" alt="Earwear Community">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">Earwear Community</h5>
+            <p class="card-text">Earbud lovers sharing reviews, tips, and music recommendations daily.</p>
+            <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card community-card mb-3">
+      <div class="row g-0">
+        <div class="col-md-4">
+          <img src="/css/images/3card4.webp" class="img-fluid rounded-start" alt="Rocks d Xebec">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <h5 class="card-title">Rocks d Xebec.</h5>
+            <p class="card-text">The ultimate crew for those who live and breathe premium audio culture.</p>
+            <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- Community Close -->
+
+
+  <!-- Footer -->
+  <footer class="position-relative">
+    <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100 footer-img" alt="Footer">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4">
+      <img src="/css/images/flogo.svg" class="p-2" alt="Logo" height="50px">
+      <h4>Stay Connected</h4>
+      <ul class="p-2" style="list-style: none;">
+        <h2>Information</h2>
+        <li>Follow us on Social Media</li>
+        <li>Imported / Marketed By</li>
+        <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
+        <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli</li>
+        <li>Nehru Place, New Delhi - 110019</li>
+        <li>PAN: AAECB6490N</li>
+        <li>Email: customercare@brandeyes.in</li>
+        <li>Phone: 01142700400</li>
+        <li>Monday to Friday — 10:00AM to 04:00PM</li>
+        <div class="d-flex">
+          <li class="p-3"><img src="/css/images/instalogo.png" alt="Instagram" height="35px"></li>
+          <li class="p-3"><img src="/css/images/youtubelogo.png" alt="YouTube" height="35px"></li>
+          <li class="p-3"><img src="/css/images/facebooklogo.png" alt="Facebook" height="35px"></li>
+          <li class="p-3"><img src="/css/images/xlogo.png" alt="X" height="35px"></li>
+          <li class="p-3"><img src="/css/images/chatlogo.png" alt="Chat" height="35px"></li>
+        </div>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="foot">
+    <p class="text-center text-white pt-2">
+      <span>&copy; 2025</span>
+      <span>Developed by: Dhruv Mehta</span>
+    </p>
+  </div>
+  <!-- Footer Close -->
+
+
+  <!-- Single JS Block -->
+  <script>
+    function playSound() {
+      let audio = document.getElementById("playaudio");
+      if (audio.paused) {
+        audio.play();
+      } else {
+        audio.pause();
+        audio.currentTime = 0;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      new bootstrap.Carousel(document.getElementById('productCarousel'), {
+        interval: 4000, wrap: true, pause: 'hover'
+      });
+      new bootstrap.Carousel(document.getElementById('carouselExample'), {
+        interval: 5000, wrap: true, pause: 'hover'
+      });
+    });
+  </script>
+
 </body>
 </html>

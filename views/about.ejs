@@ -1,205 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-   <%-  include('headerfiles.ejs')  %>
-   <link rel="stylesheet" href="/css/style.css">
-   <link rel="stylesheet" href="/css/script.js">
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="bootstrap/js/bootstrap.js">
-  </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Skullcandy</title>
+  <%- include('headerfiles.ejs') %>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
 
-  <body class="bg-dark" style="font-family:sans-serif;">
+<body class="bg-dark">
+
   <!-- NavBar -->
-<nav class="navbar navbar-expand-lg navbar " style="background-color: rgb(0, 0, 0);" data-bs-theme="dark">
- <div class="container-fluid">
-    <a class="navbar-brand " href="/">
-     <img src="/css/images/sklog10.jpeg" alt="" width="200px" height="350px">
+  <nav class="navbar navbar-expand-lg" style="background-color: rgb(0,0,0);" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/">
+        <img src="/css/images/sklog10.jpeg" alt="Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/about">About</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- NavBar Close -->
 
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
 
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+  <!-- Hero Image -->
+  <div class="about-hero">
+    <img src="/css/images/about1.webp" alt="About Hero" class="about-hero-img">
+  </div>
 
-        <li class="nav-item ">
-          <a class="nav-link active " aria-current="page" style="color:white;" href="/">Home</a>
-        </li>
-        
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/contact">Contact</a>
-         </li>
+  <!-- About Title -->
+  <h1 class="about-page-title display-1 p-5 text-center text-white">About</h1>
 
-         <li>
-          <a class="nav-link active" aria-current="page" style="color:white;" href="/about">About</a>
-        </li>
+  <!-- Working Tagline -->
+  <div class="p-2 m-2 ">
+    <h1 class="display-1 text-white">Working at 6343 <br> Feet.</h1>
+  </div>
 
-      
+  <!-- Our Culture -->
+  <div class="about-culture-heading">
+    <h1 class="text-white text-center p-3 display-3">OUR CULTURE</h1>
+  </div>
+
+  <!-- Second Image -->
+  <div class="about-img-section">
+    <img src="/css/images/about2.webp" alt="About Culture" class="about-full-img">
+  </div>
+
+  <!-- Info Block 1 -->
+  <div class="about-info-block">
+    <h1 class="display-5 text-center p-1">INFORMATION</h1>
+    <p>Skullcandy was founded in 2003 with a simple mission — bring music and culture together through premium audio products. From the ski slopes of Park City, Utah, to stages around the world, Skullcandy has always been about more than just headphones.</p>
+    <p>Our team lives and breathes music, sports, and youth culture. We design products that keep up with your lifestyle — whether you're shredding trails, gaming all night, or just vibing to your playlist. Every product is crafted with purpose: bold design, powerful sound, and built to last.</p>
+  </div>
+
+  <!-- Third Image -->
+  <div class="about-img-section">
+    <img src="/css/images/about3.webp" alt="About Story" class="about-full-img">
+  </div>
+
+  <!-- Fourth Image -->
+  <div class="about-img-section">
+    <img src="/css/images/about4.webp" alt="About Team" class="about-full-img">
+  </div>
+
+  <!-- Info Block 2 + Careers -->
+  <div class="about-info-block">
+    <h1 class="display-5 text-center p-1 pb-3">JOIN US</h1>
+    <p>We believe the best ideas come from people who are passionate about what they do. At Skullcandy, you're not just an employee — you're part of a crew that shapes the future of audio culture.</p>
+    <p>From engineering and design to marketing and community building, we're always looking for people who want to make a difference. If you live for music, love great products, and want to work somewhere that actually cares about culture — this is your place.</p>
+
+    <div class="d-flex justify-content-center align-items-center p-5">
+      <button type="button" class="btn btn-primary p-3 about-career-btn"
+        data-bs-toggle="modal" data-bs-target="#careersModal">
+        BROWSE CAREERS
+      </button>
+    </div>
+  </div>
+
+  <!-- Careers Modal -->
+  <div class="modal fade" id="careersModal" tabindex="-1" aria-labelledby="careersModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="careersModalLabel">Careers</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          The careers portal is currently under development. <br> Please check back soon!
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal Close -->
 
 
+  <!-- Footer -->
+  <footer class="position-relative">
+    <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100 footer-img" alt="Footer">
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4">
+      <img src="/css/images/flogo.svg" class="p-2" alt="Logo" height="50px">
+      <h4>Stay Connected</h4>
+      <ul class="p-2" style="list-style: none;">
+        <h2>Information</h2>
+        <li>Follow us on Social Media</li>
+        <li>Imported / Marketed By</li>
+        <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
+        <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli</li>
+        <li>Nehru Place, New Delhi - 110019</li>
+        <li>PAN: AAECB6490N</li>
+        <li>Email: customercare@brandeyes.in</li>
+        <li>Phone: 01142700400</li>
+        <li>Monday to Friday — 10:00AM to 04:00PM</li>
+        <div class="d-flex">
+          <li class="p-3"><img src="/css/images/instalogo.png" alt="Instagram" height="35px"></li>
+          <li class="p-3"><img src="/css/images/youtubelogo.png" alt="YouTube" height="35px"></li>
+          <li class="p-3"><img src="/css/images/facebooklogo.png" alt="Facebook" height="35px"></li>
+          <li class="p-3"><img src="/css/images/xlogo.png" alt="X" height="35px"></li>
+          <li class="p-3"><img src="/css/images/chatlogo.png" alt="Chat" height="35px"></li>
+        </div>
       </ul>
-      
-      
     </div>
-  </div>
-</nav> 
-<!-- NavBAR CLOSE -->
+  </footer>
 
-
-
-
-
-
-
-
-
-
-
-<div class="about1">
-  <img src="/css/images/about1.webp" alt="" width="100%"height="1158px">
-  <!-- <h1 class="display-1 p-5 text-center text-white"style="font-family:sans-serif">About</h1>   -->
-  <!-- <h1 class="display-1 text-white "style="font-family:sans-serif">Working at 6343 <br>Feet. -->
-    </h1>
-</div>
-
-
-<h1 class="display-1 p-5 text-center text-white"style="font-family:sans-serif; align-item:start;">About</h1>    
-
- 
-
- <div class="p-3 m-3 ">
-    <h1 class="display-1 text-white "style="font-family:sans-serif">Working at 6343 <br>Feet.
-    </h1> 
-</div> 
-<div class="p-4 bg-black ">
-    <h1 class="text-white text-center p-3 display-3"  style="font-family:sans-serif">OUR CULTURE</h1>
-</div> 
-
-
- <!-- 2 iMG -->
-  <div class="ImgSecond" class="img-fluid">
-       <img src="/css/images/about2.webp" alt="">
-    
-  </div>
-  <div class="bg-black w-100 text-white p-3">
-    <h1 CLASS="display-5 text-center p-1">INFORMATION</h1>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid numquam dolore temporibus deserunt,<br> dolorum laudantium harum dolorem autem nihil vel nesciunt aspern <br> atur, rerum impedit laboriosam doloribus <br> earum iure quos molestiae!</p>
-     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, sint expedita. Delectus quidem doloremque quo ipsum illo nisi incidunt reprehenderit recusandae debitis maxime aspernatur saepe, temporibus necessitatibus consequatur fugit modi voluptatum fuga. Architecto amet maiores quo tenetur. Consequatur ab est rem, nisi recusandae explicabo incidunt aperiam necessitatibus perferendis a tempora cum tenetur minus esse, voluptas quos eaque beatae ipsum? Odit ab maxime sunt nam maiores laudantium totam commodi temporibus possimus delectus doloribus, aperiam vel laborum tempora, expedita nemo minima aliquam voluptatem eaque rem. Quia vel, sit dolorum impedit dolores consectetur, nobis hic recusandae dolore, quam voluptatum iure magni corrupti molestiae enim labore eveniet qui incidunt asperiores autem unde eos. Laborum itaque exercitationem delectus quae est, molestiae, illo veritatis consequatur doloribus deleniti provident distinctio, repudiandae molestias et minus soluta hic. Delectus neque id quidem molestias consequuntur atque corporis doloribus. Facilis placeat itaque voluptate sed excepturi earum quaerat dignissimos quia sint vero.</p>
-  </div>
-  
-  <div class="img-fluid">
-    <img src="/css/images/about3.webp" alt=""width="100%">
-  </div>
- 
-  <div class="img-fluid">
-      <img src="/css/images/about4.webp" alt=""width="100%">
-   </div>  
-
-
-  <div class="bg-black w-100 text-white p-3">
-
-    <h1 CLASS="display-5 text-center p-1 pb-3">INFORMATION</h1>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid numquam dolore temporibus deserunt,<br> dolorum laudantium harum dolorem autem nihil vel nesciunt aspern <br> atur, rerum impedit laboriosam doloribus <br> earum iure quos molestiae!</p>
-     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, sint expedita. Delectus quidem doloremque quo ipsum illo nisi incidunt reprehenderit recusandae debitis maxime aspernatur saepe, temporibus necessitatibus consequatur fugit modi voluptatum fuga. Architecto amet maiores quo tenetur. Consequatur ab est rem, nisi recusandae explicabo incidunt aperiam necessitatibus perferendis a tempora cum tenetur minus esse, voluptas quos eaque beatae ipsum? Odit ab maxime sunt nam maiores laudantium totam commodi temporibus possimus delectus doloribus, aperiam vel laborum tempora, expedita nemo minima aliquam voluptatem eaque rem. Quia vel, sit dolorum impedit dolores consectetur, nobis hic recusandae dolore, quam voluptatum iure magni corrupti molestiae enim labore eveniet qui incidunt asperiores autem unde eos. Laborum itaque exercitationem delectus quae est, molestiae, illo veritatis consequatur doloribus deleniti provident distinctio, repudiandae molestias et minus soluta hic. Delectus neque id quidem molestias consequuntur atque corporis doloribus. Facilis placeat itaque voluptate sed excepturi earum quaerat dignissimos quia sint vero.</p>
-  
-     <div class="d-flex justify-content-center align-items-center p-5 >
-     <button type="button" class="btn btn-primary p-3 bg-black" data-bs-toggle="modal" data-bs-target="#exampleModal"style="">
-   BROWSE CAREERS
-</button>
-</div>
-<!-- Modal -->
-<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel">Cant Work</h1>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        The Developer Have Not Learn The Backend <br>So you Have To Wait.
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <button type="button" class="btn btn-primary">Save changes</button>
-      </div>
-    </div>
-  </div>
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-  <!-- footer 1-->
- 
-    
-   <footer class="position-relative">
-  <img src="https://www.skullcandy.in/_next/static/media/footer.b8157550.webp" class="img-fluid w-100" style="height: 500px;">
-  <div class="position-absolute top-50 start-50 translate-middle text-white text-center p-4 ">
-    <img src="/css/images/flogo.svg" class="p-2alt="height="50px">
-    <h4>Stay Connected</h4>
-    <ul class="p-2 "style="list-style: none;">
-      <h2>Information</h2>
-      <li>Follow us on Social Media</li>
-      <li>Imported / Marketed By</li>
-          <li>BRAND EYES DISTRIBUTORS PVT. LTD.</li>
-          <li>Address: 2nd Floor, 201, 67-68 Chandra Bhawanli </li>
-          <li>Nehru Place, New Delhi - 110019 </li>
-          <li>PAN: AAECB6490N </li>
-          <li>Email:customercare@brandeyes.in </li>
-          <li>Phone:01142700400li </li>
-          <li>Monday to Friday </li>
-          <li>10.00AM to 04.00PM</li>
-          <div class=""style="display: flex;">
-            <li class="p-3"><img src="/css/images/instalogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/youtubelogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/facebooklogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/xlogo.png" alt=""height="35px"></li>
-            <li class="p-3"><img src="/css/images/chatlogo.png" alt=""height="35px"></li>
-          </div>
-         
-    </ul>
+  <div class="foot">
+    <p class="text-center text-white pt-2">
+      <span>&copy; 2025</span>
+      <span>Developed by: Dhruv Mehta</span>
+    </p>
   </div>
 
-</footer>
-<!-- footer 1 close -->
-
-<!-- footer2 -->
-<div class="foot">
-
- <p class="text-center text-white pt-2">
-  <span>&copy; 2025</span>
-  <span>Developed by: Dhruv Mehta</span>
-</p>
-
-
-</div>
+</body>
+</html>
